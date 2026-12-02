@@ -2,6 +2,7 @@
 
 ## 2026-12-02
 
+- Re-reviewed Uniform Group Creator and raised its overall score from 4.3 to 4.4. The rotation benchmark records successful zero-repeat cases and repeats produced with the strict per-round setting enabled. [Updated review](./docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md)
 - Added Balanced Group Maker at 4.0 after testing numeric and categorical balancing, pair constraints, custom size bounds, contradiction handling, and Excel export.
 - Raised BeGoodTool Smart Grouping Tool from 3.0 to 3.5 after verifying the fix for uneven groups. Documented its best-effort handling of conflicting rules and rechecked drag-and-drop and Excel export.
 - Updated the 511-tool catalog, rankings, CSV, interaction evidence, and GitHub Pages explorer. [Review of issues #7 and #8](./docs/ISSUE_REVIEWS_2026-12-02.md)

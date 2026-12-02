@@ -1,6 +1,6 @@
 {
   "date": "2026-09-23",
-  "description": "Full 503-tool review of live group interaction and manual result editing; see docs/INTERACTION_FEATURE_AUDIT_2026-09-23.md. Three 2026-10-01 market additions were subsequently reviewed and added with rank updates. Uniform Group Creator was live-reviewed and added on 2026-10-08 with rank updates. Visora, Pick & Shuffle, and Peabody Teach were live-reviewed and incorporated on 2026-11-03, with rank updates. Balanced Group Maker was added on 2026-12-02 and BeGoodTool was retested with a verified manual edit and export.",
+  "description": "Full 503-tool review of live group interaction and manual result editing; see docs/INTERACTION_FEATURE_AUDIT_2026-09-23.md. Three 2026-10-01 market additions were subsequently reviewed and added with rank updates. Uniform Group Creator was live-reviewed and added on 2026-10-08 with rank updates. Visora, Pick & Shuffle, and Peabody Teach were live-reviewed and incorporated on 2026-11-03, with rank updates. Balanced Group Maker was added on 2026-12-02 and BeGoodTool was retested with a verified manual edit and export. Uniform Group Creator gained verified reveal and draft support in the 2026-12-02 retest.",
   "fields": [
     "Progressive group reveal",
     "Interactive assignment process",
@@ -62,8 +62,35 @@
       "confidence": "low"
     },
     {
-      "id": "social-golfer-online",
+      "id": "uniform-group-creator",
       "rank": 3,
+      "features": {
+        "Progressive group reveal": "yes",
+        "Interactive assignment process": "yes",
+        "Manual post-generation editing": "yes"
+      },
+      "evidence": {
+        "Progressive group reveal": {
+          "basis": "live",
+          "url": "https://uniformgroupcreator.com/",
+          "note": "2026-12-02 live demo: selected By Group and advanced from none to one of five revealed groups. The other four groups stayed hidden."
+        },
+        "Interactive assignment process": {
+          "basis": "live",
+          "url": "https://uniformgroupcreator.com/",
+          "note": "2026-12-02 live soccer demo: started the Snake Draft board and made a manual player pick. The player appeared on the team roster and its statistics updated."
+        },
+        "Manual post-generation editing": {
+          "basis": "live",
+          "url": "https://uniformgroupcreator.com/",
+          "note": "2026-10-08 live test: dragged a member between groups and verified the edit through exports, reload, and JSON restoration. The 2026-12-02 visualizer still exposes drag-and-drop, swap, and Constraint Lock controls. Current help documents a deliberate override that retains the rule and reports the violation."
+        }
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "social-golfer-online",
+      "rank": 4,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -90,7 +117,7 @@
     },
     {
       "id": "tourneycard-golf-randomizer",
-      "rank": 4,
+      "rank": 5,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -111,33 +138,6 @@
           "basis": "no-visible-support",
           "url": "https://tourneycard.com/",
           "note": "Reviewed workflow covers roster/settings, group generation, and result actions, but no post-generation move/swap control is documented."
-        }
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "uniform-group-creator",
-      "rank": 5,
-      "features": {
-        "Progressive group reveal": "no",
-        "Interactive assignment process": "no",
-        "Manual post-generation editing": "yes"
-      },
-      "evidence": {
-        "Progressive group reveal": {
-          "basis": "no-visible-support",
-          "url": "https://uniformgroupcreator.com/",
-          "note": "2026-10-08 live review: generation completed with a summary dialog followed by the full group visualizer. No paced or staged member/group reveal was visible."
-        },
-        "Interactive assignment process": {
-          "basis": "no-visible-support",
-          "url": "https://uniformgroupcreator.com/",
-          "note": "2026-10-08 live review: Generate Uniform Groups produces a complete assignment. Manual drag-and-drop is result editing, not an interactive draw/draft process."
-        },
-        "Manual post-generation editing": {
-          "basis": "live",
-          "url": "https://uniformgroupcreator.com/",
-          "note": "2026-10-08 live review: dragged Finn from Group 2 into Group 1, producing 5/3 members and totals 26/18. The edit survived exports, reload, and JSON backup restoration. Moving Ben toward Cora triggered an apart-rule warning; cancellation retained the assignment. The override dialog states that continuing removes conflicting rules."
         }
       },
       "confidence": "high"

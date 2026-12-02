@@ -6,8 +6,8 @@ This pass reviews every ranked tool for three ways people use a grouping result:
 
 | Feature | Yes | Partial | No |
 |---|---:|---:|---:|
-| Progressive group reveal | 12 | 0 | 499 |
-| Interactive assignment process | 7 | 7 | 497 |
+| Progressive group reveal | 13 | 0 | 498 |
+| Interactive assignment process | 8 | 7 | 496 |
 | Manual post-generation editing | 29 | 2 | 480 |
 
 The initial 2026-09-23 review covered 503 tools. With later additions through 2026-12-02, the evidence covers 511 tools and 1,533 field decisions. Evidence confidence is high for 434 tools, medium for 21, and low for 56. Low-confidence entries generally have gated, blocked, or unavailable workflows; their `no` values mean support was not visible in the reviewed material. The evidence file retains this confidence per tool.
@@ -37,5 +37,7 @@ This pass exposed stale product descriptions beyond the three new fields. SpinOf
 **2026-11-03 additions:** Visora, Pick & Shuffle, and Peabody Teach were live-reviewed and added. All three show complete assignments together and provide no observed member move/swap controls. Their staged reveal, interactive assignment, and manual editing values are no; full-screen presentation is recorded separately.
 
 On 2026-12-02, Balanced Group Maker was added with all three interaction fields set to `no`. Its standalone web form returns complete assignments and the downloadable workbook in one response. BeGoodTool still displays groups together and supports dragging a member between groups, then exporting the edited assignment. [Live review](./ISSUE_REVIEWS_2026-12-02.md)
+
+The December 2 Uniform Group Creator retest verified group-by-group reveal and a live draft pick in its accountless demos. Both feature values changed to `yes`. Manual editing was verified in October, and the current visualizer still exposes drag-and-drop and swap controls with a constraint lock. [Updated review](./UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md)
 
 The 2026-09-23 audit recorded feature support without recalculating existing tools' ratings. Subsequent additions have separate full reviews and ratings. Animation and presentation can make the grouping experience more useful, while assignment quality continues to describe the groups produced.

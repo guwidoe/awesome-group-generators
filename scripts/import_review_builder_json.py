@@ -51,7 +51,7 @@ USE_CASE_SHORTLISTS = [
     (
         "Constraint-aware grouping",
         ["GroupMixer", "Uniform Group Creator", "Clever Groups"],
-        "Compare multi-round constraints, single-session attribute balancing with pair rules, and participant-preference matching.",
+        "Compare multi-round constraints, browser-local attribute balancing with pair rules, and participant-preference matching.",
     ),
     (
         "Preference/self-entry matching",
@@ -71,7 +71,7 @@ USE_CASE_SHORTLISTS = [
     (
         "Adjust groups after generation",
         ["GroupMixer", "Uniform Group Creator", "Clever Groups"],
-        "Use these when a generated draft needs organizer changes; Uniform Group Creator warns about conflicts and lets an override remove affected rules.",
+        "Use these when a generated draft needs organizer changes. Uniform Group Creator offers a constraint lock and conflict warnings.",
     ),
     (
         "Polished simple random splitters",
@@ -307,6 +307,8 @@ This repository publishes a review dataset, scoring methodology, correction work
 - [`docs/MARKET_REVIEW_2026-10-01.md`](./docs/MARKET_REVIEW_2026-10-01.md) — live reviews of three new tools and the Clever Groups update
 - [`docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-10-08.md`](./docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-10-08.md) — tested balancing, constraints, exports, and privacy discrepancies for issue #6
 - [`data/review-evidence/uniform-group-creator-2026-10-08.json`](./data/review-evidence/uniform-group-creator-2026-10-08.json) — reproducible cases and results for that review
+- [`docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md`](./docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md) — current review and repeat-avoidance comparison for Uniform Group Creator
+- [`data/benchmarks/uniform-group-creator-2026-12-02.json`](./data/benchmarks/uniform-group-creator-2026-12-02.json) — full rotation schedules and independently counted repeats
 - [`docs/MARKET_REVIEW_2026-11-03.md`](./docs/MARKET_REVIEW_2026-11-03.md) — November additions and Social Golfer corrections
 - [`data/review-evidence/market-review-2026-11-03.json`](./data/review-evidence/market-review-2026-11-03.json) — live test cases and records for those updates
 - [`docs/ISSUE_REVIEWS_2026-12-02.md`](./docs/ISSUE_REVIEWS_2026-12-02.md) — BeGoodTool regression retest and Balanced Group Maker review for issues #7 and #8

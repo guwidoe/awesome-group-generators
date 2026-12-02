@@ -1,5 +1,7 @@
 # Uniform Group Creator review
 
+The [December 2 review and rotation benchmark](./UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md) covers the current workflows, plan limits, and rating. This page records the October release that was tested.
+
 [Uniform Group Creator](https://uniformgroupcreator.com/) joins the ranked catalog at **4.3 overall, rank 5**, following the suggestion in [issue #6](https://github.com/guwidoe/awesome-group-generators/issues/6). The 2026-10-08 review found a strong single-session attribute balancer with working pair rules, fixed placement, local projects, manual adjustments, and detailed exports. Scores follow [METHODOLOGY.md](../METHODOLOGY.md). The catalog now contains 507 tools.
 
 | Overall | Ease | Design | Features | Outputs | Privacy | Account | Results |

@@ -27,13 +27,15 @@ This repository publishes a review dataset, scoring methodology, correction work
 - [`docs/MARKET_REVIEW_2026-10-01.md`](./docs/MARKET_REVIEW_2026-10-01.md) — live reviews of three new tools and the Clever Groups update
 - [`docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-10-08.md`](./docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-10-08.md) — tested balancing, constraints, exports, and privacy discrepancies for issue #6
 - [`data/review-evidence/uniform-group-creator-2026-10-08.json`](./data/review-evidence/uniform-group-creator-2026-10-08.json) — reproducible cases and results for that review
+- [`docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md`](./docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md) — current review and repeat-avoidance comparison for Uniform Group Creator
+- [`data/benchmarks/uniform-group-creator-2026-12-02.json`](./data/benchmarks/uniform-group-creator-2026-12-02.json) — full rotation schedules and independently counted repeats
 - [`docs/MARKET_REVIEW_2026-11-03.md`](./docs/MARKET_REVIEW_2026-11-03.md) — November additions and Social Golfer corrections
 - [`data/review-evidence/market-review-2026-11-03.json`](./data/review-evidence/market-review-2026-11-03.json) — live test cases and records for those updates
 - [`docs/ISSUE_REVIEWS_2026-12-02.md`](./docs/ISSUE_REVIEWS_2026-12-02.md) — BeGoodTool regression retest and Balanced Group Maker review for issues #7 and #8
 - [`data/review-evidence/issue-reviews-2026-12-02.json`](./data/review-evidence/issue-reviews-2026-12-02.json) — synthetic inputs, measured assignments, and export checks
 - [`data/review-evidence/interaction-features-2026-09-23.json`](./data/review-evidence/interaction-features-2026-09-23.json) — per-tool support evidence for those three features
 
-Current export: **511 tools**, base review-builder revision **552**, exported **2026-12-02T09:57:50+00:00**.
+Current export: **511 tools**, base review-builder revision **552**, exported **2026-12-02T11:04:04+00:00**.
 
 ## Related and out-of-scope resources
 
@@ -49,11 +51,11 @@ The shortlists below show three candidates per use case so readers can compare l
 |---|---|---|---|---|
 | Useful for serious group-generation jobs | [GroupMixer](https://www.groupmixer.app) (4.7) | [ChatGPT Pro Extended Reasoning](https://chatgpt.com/plans/pro/) (4.5) | [Social Golfer Online](https://socialgolfer.online/) (4.3) | For broad, real-world grouping problems, compare a purpose-built solver against AI-assisted custom workflows and niche schedulers. |
 | Multi-round / repeat minimization | [GroupMixer](https://www.groupmixer.app) (4.7) | [Social Golfer Online](https://socialgolfer.online/) (4.3) | [Good-Enough Golfers](https://goodenoughgolfers.com/) (4) | These tools focus on repeated rounds and reducing duplicate pairings; some are broad planners while others are golf/social-golfer-specific. |
-| Constraint-aware grouping | [GroupMixer](https://www.groupmixer.app) (4.7) | [Uniform Group Creator](https://uniformgroupcreator.com/) (4.3) | [Clever Groups](https://clevergroups.com/try/group-generator) (4.2) | Compare multi-round constraints, single-session attribute balancing with pair rules, and participant-preference matching. |
+| Constraint-aware grouping | [GroupMixer](https://www.groupmixer.app) (4.7) | [Uniform Group Creator](https://uniformgroupcreator.com/) (4.4) | [Clever Groups](https://clevergroups.com/try/group-generator) (4.2) | Compare multi-round constraints, browser-local attribute balancing with pair rules, and participant-preference matching. |
 | Preference/self-entry matching | [Clever Groups](https://clevergroups.com/try/group-generator) (4.2) | [BuddyMatcher](https://www.buddymatcher.co.uk/) (3.8) | [Educatarea Random Group Generator](https://educatarea.com/random-group-generator/) (4) | These are credible alternatives when participant preference capture or classroom-specific setup matters more than repeat minimization. |
 | Staged group reveal | [GroupMixer](https://www.groupmixer.app) (4.7) | [Batch Group Generator](https://batch.basith.me/) (3.6) | [Online Stopwatch Random Group Generator](https://www.online-stopwatch.com/random-group-generators/) (2.7) | These reveal generated assignments in stages for an audience; they differ in classroom polish, controls, and exports. |
 | Interactive assignment | [Picker Wheel Team Picker](https://pickerwheel.com/tools/random-team-generator/) (3.6) | [Draftastic](https://www.draftastic.co/) (3.6) | [PairForm](https://pair-form.com/) (4) | These let participants or organizers actively assign people through a wheel, draft, or self-join flow. |
-| Adjust groups after generation | [GroupMixer](https://www.groupmixer.app) (4.7) | [Uniform Group Creator](https://uniformgroupcreator.com/) (4.3) | [Clever Groups](https://clevergroups.com/try/group-generator) (4.2) | Use these when a generated draft needs organizer changes; Uniform Group Creator warns about conflicts and lets an override remove affected rules. |
+| Adjust groups after generation | [GroupMixer](https://www.groupmixer.app) (4.7) | [Uniform Group Creator](https://uniformgroupcreator.com/) (4.4) | [Clever Groups](https://clevergroups.com/try/group-generator) (4.2) | Use these when a generated draft needs organizer changes. Uniform Group Creator offers a constraint lock and conflict warnings. |
 | Polished simple random splitters | [Wooclap Team Picker](https://tool.wooclap.com/en/free-group-maker) (3.3) | [Calcbe Team Generator](https://calcbe.com/en/tools/team-generator/) (3.8) | [Instructron Group Generator](https://instructron.com/tools/group-generator) (3.9) | Good choices when you only need quick one-off random groups and do not need a full planning workspace. |
 | Mobile/native team generation | [Team Shake](https://www.rhine-o.com/www/iphone-apps/team-shake/) (4) | [ClassDojo Group Maker](https://www.classdojo.com/toolkit/groupmaker/) (2.7) | [Classroomscreen Group Maker](https://classroomscreen.com/app/template/widget-tutorials-tutorial-group-maker-v1) (3.7) | Useful when the organizer is already in a classroom/mobile app workflow. |
 | Privacy-friendly browser/local options | [GroupMixer](https://www.groupmixer.app) (4.7) | [Good-Enough Golfers](https://goodenoughgolfers.com/) (4) | [Calcbe Team Generator](https://calcbe.com/en/tools/team-generator/) (3.8) | These avoid the worst ad-tech/hosted-roster patterns among the reviewed tools. |
@@ -64,9 +66,9 @@ The shortlists below show three candidates per use case so readers can compare l
 |---:|---|---:|---|---|
 | 1 | [GroupMixer](https://www.groupmixer.app) | 4.7 | Almost every group generation usecase | multi-round, constraints, privacy-friendly, strong-exports |
 | 2 | [ChatGPT Pro Extended Reasoning](https://chatgpt.com/plans/pro/) | 4.5 | Complex natural-language grouping drafts when cost and verification are acceptable | multi-round, constraints, strong-exports, ai-assisted |
-| 3 | [Social Golfer Online](https://socialgolfer.online/) | 4.3 | Golf leagues, trips, tournaments, and other multi-round schedules where avoiding repeat pairings matters | multi-round, constraints, strong-exports |
-| 4 | [TourneyCard Golf Randomizer](https://tourneycard.com/) | 4.3 | Social-golfer-style golf schedule optimizer with repeat diagnostics, partner preferences, and Excel/Markdown output | multi-round, constraints, strong-exports |
-| 5 | [Uniform Group Creator](https://uniformgroupcreator.com/) | 4.3 | Single-session multi-attribute balancing with pair rules, fixed placements, local projects, and detailed exports | constraints, strong-exports |
+| 3 | [Uniform Group Creator](https://uniformgroupcreator.com/) | 4.4 | Browser-local multi-attribute balancing, sequential rotations, and live reveal or drafting | multi-round, constraints, strong-exports |
+| 4 | [Social Golfer Online](https://socialgolfer.online/) | 4.3 | Golf leagues, trips, tournaments, and other multi-round schedules where avoiding repeat pairings matters | multi-round, constraints, strong-exports |
+| 5 | [TourneyCard Golf Randomizer](https://tourneycard.com/) | 4.3 | Social-golfer-style golf schedule optimizer with repeat diagnostics, partner preferences, and Excel/Markdown output | multi-round, constraints, strong-exports |
 | 6 | [Clever Groups](https://clevergroups.com/try/group-generator) | 4.2 | Preference-based classroom, camp, event, and accommodation grouping | constraints, self-join, strong-exports |
 | 7 | [Balanced Random Team Maker / Hobbada](https://hobbada.github.io/en/) | 4.1 | Multilingual browser team maker with ability balancing, keep-apart, keep-together, and captains | constraints |
 | 8 | [CATME Team-Maker](https://info.catme.org/features/team-maker/) | 4.1 | Criterion-based student team formation with weighted instructor survey criteria | constraints |
@@ -89,9 +91,9 @@ The shortlists below show three candidates per use case so readers can compare l
 |---:|---|---:|---|---|
 | 1 | [GroupMixer](https://www.groupmixer.app) | 4.7 | Almost every group generation usecase | multi-round, constraints, privacy-friendly, strong-exports |
 | 2 | [ChatGPT Pro Extended Reasoning](https://chatgpt.com/plans/pro/) | 4.5 | Complex natural-language grouping drafts when cost and verification are acceptable | multi-round, constraints, strong-exports, ai-assisted |
-| 3 | [Social Golfer Online](https://socialgolfer.online/) | 4.3 | Golf leagues, trips, tournaments, and other multi-round schedules where avoiding repeat pairings matters | multi-round, constraints, strong-exports |
-| 4 | [TourneyCard Golf Randomizer](https://tourneycard.com/) | 4.3 | Social-golfer-style golf schedule optimizer with repeat diagnostics, partner preferences, and Excel/Markdown output | multi-round, constraints, strong-exports |
-| 5 | [Uniform Group Creator](https://uniformgroupcreator.com/) | 4.3 | Single-session multi-attribute balancing with pair rules, fixed placements, local projects, and detailed exports | constraints, strong-exports |
+| 3 | [Uniform Group Creator](https://uniformgroupcreator.com/) | 4.4 | Browser-local multi-attribute balancing, sequential rotations, and live reveal or drafting | multi-round, constraints, strong-exports |
+| 4 | [Social Golfer Online](https://socialgolfer.online/) | 4.3 | Golf leagues, trips, tournaments, and other multi-round schedules where avoiding repeat pairings matters | multi-round, constraints, strong-exports |
+| 5 | [TourneyCard Golf Randomizer](https://tourneycard.com/) | 4.3 | Social-golfer-style golf schedule optimizer with repeat diagnostics, partner preferences, and Excel/Markdown output | multi-round, constraints, strong-exports |
 | 6 | [Clever Groups](https://clevergroups.com/try/group-generator) | 4.2 | Preference-based classroom, camp, event, and accommodation grouping | constraints, self-join, strong-exports |
 | 7 | [Balanced Random Team Maker / Hobbada](https://hobbada.github.io/en/) | 4.1 | Multilingual browser team maker with ability balancing, keep-apart, keep-together, and captains | constraints |
 | 8 | [CATME Team-Maker](https://info.catme.org/features/team-maker/) | 4.1 | Criterion-based student team formation with weighted instructor survey criteria | constraints |
