@@ -1,0 +1,565 @@
+{
+  "date": "2026-12-02",
+  "reviews": [
+    {
+      "id": "begoodtool-smart-grouping-tool",
+      "issue": "https://github.com/guwidoe/awesome-group-generators/issues/7",
+      "url": "https://begoodtool.com/smart-grouping/en",
+      "rank": 108,
+      "scoreBefore": {
+        "overall": 3.0,
+        "resultQuality": 2.4
+      },
+      "scoreAfter": {
+        "overall": 3.5,
+        "resultQuality": 3.6
+      },
+      "method": "Parse each fictional roster in the free English UI, set the requested group count, add rules if present, and start grouping. Read membership, the bench count, and violation counters from the result.",
+      "groupingCases": [
+        {
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia"
+          ],
+          "requestedGroups": 3,
+          "allowPlusOrMinusOne": true,
+          "groups": [
+            [
+              "Cy",
+              "Eli",
+              "Gia"
+            ],
+            [
+              "Ada",
+              "Bo"
+            ],
+            [
+              "Di",
+              "Flo"
+            ]
+          ],
+          "groupSizes": [
+            3,
+            2,
+            2
+          ],
+          "benchCount": 0,
+          "reportedHardViolations": 0
+        },
+        {
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia",
+            "Hal",
+            "Ira",
+            "Jo",
+            "Kai",
+            "Lou"
+          ],
+          "requestedGroups": 3,
+          "allowPlusOrMinusOne": true,
+          "groups": [
+            [
+              "Ada",
+              "Bo",
+              "Gia",
+              "Kai"
+            ],
+            [
+              "Eli",
+              "Hal",
+              "Ira",
+              "Lou"
+            ],
+            [
+              "Cy",
+              "Di",
+              "Flo",
+              "Jo"
+            ]
+          ],
+          "groupSizes": [
+            4,
+            4,
+            4
+          ],
+          "benchCount": 0,
+          "reportedHardViolations": 0
+        },
+        {
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia"
+          ],
+          "requestedGroups": 3,
+          "allowPlusOrMinusOne": true,
+          "groups": [
+            [
+              "Bo",
+              "Cy",
+              "Eli"
+            ],
+            [
+              "Di",
+              "Flo"
+            ],
+            [
+              "Ada",
+              "Gia"
+            ]
+          ],
+          "groupSizes": [
+            3,
+            2,
+            2
+          ],
+          "benchCount": 0,
+          "reportedHardViolations": 0
+        },
+        {
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia",
+            "Hal",
+            "Ira",
+            "Jo",
+            "Kai",
+            "Lou"
+          ],
+          "requestedGroups": 3,
+          "allowPlusOrMinusOne": true,
+          "groups": [
+            [
+              "Cy",
+              "Eli",
+              "Flo",
+              "Jo"
+            ],
+            [
+              "Ada",
+              "Bo",
+              "Hal",
+              "Ira"
+            ],
+            [
+              "Di",
+              "Gia",
+              "Kai",
+              "Lou"
+            ]
+          ],
+          "groupSizes": [
+            4,
+            4,
+            4
+          ],
+          "benchCount": 0,
+          "reportedHardViolations": 0
+        },
+        {
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia",
+            "Hal"
+          ],
+          "requestedGroups": 2,
+          "allowPlusOrMinusOne": true,
+          "groups": [
+            [
+              "Cy",
+              "Eli",
+              "Gia",
+              "Hal"
+            ],
+            [
+              "Ada",
+              "Bo",
+              "Di",
+              "Flo"
+            ]
+          ],
+          "groupSizes": [
+            4,
+            4
+          ],
+          "benchCount": 0,
+          "reportedHardViolations": 0,
+          "hardRules": [
+            [
+              "Ada",
+              "together",
+              "Bo"
+            ],
+            [
+              "Cy",
+              "apart",
+              "Di"
+            ]
+          ]
+        },
+        {
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia",
+            "Hal"
+          ],
+          "requestedGroups": 2,
+          "allowPlusOrMinusOne": true,
+          "groups": [
+            [
+              "Cy",
+              "Di",
+              "Gia",
+              "Hal"
+            ],
+            [
+              "Ada",
+              "Bo",
+              "Eli",
+              "Flo"
+            ]
+          ],
+          "groupSizes": [
+            4,
+            4
+          ],
+          "benchCount": 0,
+          "reportedHardViolations": 1,
+          "hardRules": [
+            [
+              "Ada",
+              "together",
+              "Bo"
+            ],
+            [
+              "Ada",
+              "apart",
+              "Bo"
+            ]
+          ]
+        }
+      ],
+      "manualEditAndExport": {
+        "groupsBefore": [
+          [
+            "ReviewOrchidB",
+            "ReviewOrchidE"
+          ],
+          [
+            "ReviewOrchidA",
+            "ReviewOrchidC"
+          ],
+          [
+            "ReviewOrchidD",
+            "ReviewOrchidF"
+          ]
+        ],
+        "movedFromGroup": 1,
+        "movedToGroup": 2,
+        "movedPerson": "ReviewOrchidB",
+        "groupsAfter": [
+          [
+            "ReviewOrchidE"
+          ],
+          [
+            "ReviewOrchidA",
+            "ReviewOrchidC",
+            "ReviewOrchidB"
+          ],
+          [
+            "ReviewOrchidD",
+            "ReviewOrchidF"
+          ]
+        ],
+        "xlsxSheets": [
+          "Groups",
+          "Rules",
+          "Violations"
+        ],
+        "xlsxMatchesEditedMembership": true
+      },
+      "network": {
+        "observedThirdPartyHosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google",
+          "fonts.googleapis.com",
+          "fonts.gstatic.com",
+          "fundingchoicesmessages.google.com",
+          "lh3.googleusercontent.com",
+          "pagead2.googlesyndication.com",
+          "static.cloudflareinsights.com"
+        ],
+        "syntheticNamesObservedInInspectedUrlsOrRequestBodies": false,
+        "rosterScope": "Exact synthetic-name search in the captured request URLs and available bodies for the six-person manual edit and Excel case."
+      }
+    },
+    {
+      "id": "balanced-group-maker",
+      "issue": "https://github.com/guwidoe/awesome-group-generators/issues/8",
+      "url": "https://group-maker.kindoflost.com/",
+      "rank": 14,
+      "score": 4.0,
+      "sources": {
+        "sampleWorkbook": "https://group-maker.kindoflost.com/sample",
+        "privacyPolicy": "https://group-maker.kindoflost.com/privacy",
+        "sheetsMarketplace": "https://workspace.google.com/marketplace/app/balanced_group_maker/1024827901921",
+        "mcpDocs": "https://group-maker.kindoflost.com/mcp-server"
+      },
+      "method": "Submit XLSX files to the public form. Inspect the returned group membership and diagnostics and open the exported XLSX to compare the values with calculations from the input.",
+      "sample": {
+        "requestedGroups": 6,
+        "groups": [
+          [
+            "Ava",
+            "Sofia",
+            "Mia",
+            "Jonas",
+            "Marco"
+          ],
+          [
+            "Liam",
+            "Mateo",
+            "Chloe",
+            "Hugo",
+            "Priya"
+          ],
+          [
+            "Noah",
+            "Diego",
+            "Nora",
+            "Ruby",
+            "Yara"
+          ],
+          [
+            "Lucas",
+            "Ethan",
+            "Zoe",
+            "Tess",
+            "Felix"
+          ],
+          [
+            "Emma",
+            "Isla",
+            "Omar",
+            "Kai",
+            "Lena"
+          ],
+          [
+            "Leo",
+            "Aria",
+            "Ravi",
+            "Nina",
+            "Theo"
+          ]
+        ],
+        "diagnosticSections": [
+          "gender: each group against the class",
+          "reading level: each group against the class",
+          "math score: each group against the class",
+          "first language: each group against the class",
+          "club: each group against the class"
+        ],
+        "togetherGroup": [
+          "Ava",
+          "Sofia",
+          "Mia"
+        ],
+        "separatedPeople": [
+          "Noah",
+          "Ethan",
+          "Leo"
+        ]
+      },
+      "eightPersonCase": {
+        "columns": [
+          "student",
+          "label",
+          "score",
+          "must be together",
+          "must be apart"
+        ],
+        "priorityRow": [
+          "priority",
+          1,
+          2,
+          null,
+          null
+        ],
+        "requestedGroups": 2,
+        "rows": [
+          [
+            "Ava",
+            "A",
+            1,
+            "pair",
+            ""
+          ],
+          [
+            "Ben",
+            "B",
+            8,
+            "pair",
+            ""
+          ],
+          [
+            "Cora",
+            "A",
+            2,
+            "",
+            "split"
+          ],
+          [
+            "Dan",
+            "A",
+            3,
+            "",
+            "split"
+          ],
+          [
+            "Eli",
+            "A",
+            4,
+            "",
+            ""
+          ],
+          [
+            "Flo",
+            "B",
+            5,
+            "",
+            ""
+          ],
+          [
+            "Gia",
+            "B",
+            6,
+            "",
+            ""
+          ],
+          [
+            "Hal",
+            "B",
+            7,
+            "",
+            ""
+          ]
+        ],
+        "groups": [
+          [
+            "Ava",
+            "Ben",
+            "Dan",
+            "Gia"
+          ],
+          [
+            "Cora",
+            "Eli",
+            "Flo",
+            "Hal"
+          ]
+        ],
+        "numericMeans": [
+          4.5,
+          4.5
+        ],
+        "labelCounts": [
+          {
+            "A": 2,
+            "B": 2
+          },
+          {
+            "A": 2,
+            "B": 2
+          }
+        ],
+        "xlsxSheets": [
+          "people",
+          "groups",
+          "balance"
+        ],
+        "xlsxMaxDeviations": {
+          "label": 0,
+          "score": 0
+        }
+      },
+      "sizeBoundsCase": {
+        "additionalRows": [
+          [
+            "Iris",
+            "A",
+            5,
+            "",
+            ""
+          ],
+          [
+            "Jules",
+            "B",
+            4,
+            "",
+            ""
+          ]
+        ],
+        "minimumSize": 3,
+        "maximumSize": 4,
+        "groups": [
+          [
+            "Ava",
+            "Ben",
+            "Cora",
+            "Hal"
+          ],
+          [
+            "Dan",
+            "Flo",
+            "Gia"
+          ],
+          [
+            "Eli",
+            "Iris",
+            "Jules"
+          ]
+        ]
+      },
+      "contradictoryCase": {
+        "changeToEightPersonCase": "Set must be apart to clash for both Ava and Ben, keeping their existing together code.",
+        "httpStatus": 422,
+        "visibleError": "Ava and Ben are in the same together-group but also share apart-group clash; they can't be both together and apart.",
+        "producedAssignment": false
+      },
+      "limits": [
+        "The Google Sheets add-on and MCP solver were documented but not used in the live test.",
+        "The workbook was sent to the server. Data-retention claims and large-instance performance were not verified."
+      ]
+    }
+  ]
+}

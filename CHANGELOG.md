@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-02
+
+- Added Balanced Group Maker at 4.0 after testing numeric and categorical balancing, pair constraints, custom size bounds, contradiction handling, and Excel export.
+- Raised BeGoodTool Smart Grouping Tool from 3.0 to 3.5 after verifying the fix for uneven groups. Documented its best-effort handling of conflicting rules and rechecked drag-and-drop and Excel export.
+- Updated the 511-tool catalog, rankings, CSV, interaction evidence, and GitHub Pages explorer. [Review of issues #7 and #8](./docs/ISSUE_REVIEWS_2026-12-02.md)
+
 ## 2026-10-08
 
 - Added Uniform Group Creator from issue #6 after live tests of numeric/category balancing, together/apart rules, fixed placement, strict category separation, manual editing, CSV import, CSV/Excel/PDF exports, and a JSON backup round trip.

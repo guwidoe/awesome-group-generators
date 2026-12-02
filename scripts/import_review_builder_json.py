@@ -309,6 +309,8 @@ This repository publishes a review dataset, scoring methodology, correction work
 - [`data/review-evidence/uniform-group-creator-2026-10-08.json`](./data/review-evidence/uniform-group-creator-2026-10-08.json) — reproducible cases and results for that review
 - [`docs/MARKET_REVIEW_2026-11-03.md`](./docs/MARKET_REVIEW_2026-11-03.md) — November additions and Social Golfer corrections
 - [`data/review-evidence/market-review-2026-11-03.json`](./data/review-evidence/market-review-2026-11-03.json) — live test cases and records for those updates
+- [`docs/ISSUE_REVIEWS_2026-12-02.md`](./docs/ISSUE_REVIEWS_2026-12-02.md) — BeGoodTool regression retest and Balanced Group Maker review for issues #7 and #8
+- [`data/review-evidence/issue-reviews-2026-12-02.json`](./data/review-evidence/issue-reviews-2026-12-02.json) — synthetic inputs, measured assignments, and export checks
 - [`data/review-evidence/interaction-features-2026-09-23.json`](./data/review-evidence/interaction-features-2026-09-23.json) — per-tool support evidence for those three features
 
 Current export: **{meta['toolCount']} tools**, base review-builder revision **{meta.get('sourceRevisionId')}**, exported **{meta['exportedAt']}**.
