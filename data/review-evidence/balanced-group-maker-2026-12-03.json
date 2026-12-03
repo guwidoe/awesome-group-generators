@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-03",
+  "id": "balanced-group-maker",
+  "issue": "https://github.com/guwidoe/awesome-group-generators/issues/9",
+  "url": "https://group-maker.kindoflost.com/",
+  "rank": 4,
+  "score": 4.3,
+  "rotationCases": [
+    {
+      "input": {
+        "format": "pasted name column",
+        "header": "Full Name",
+        "names": [
+          "Orchid 1",
+          "Orchid 2",
+          "Orchid 3",
+          "Orchid 4",
+          "Orchid 5",
+          "Orchid 6",
+          "Orchid 7",
+          "Orchid 8",
+          "Orchid 9"
+        ]
+      },
+      "verifiedCsvHeader": [
+        "person",
+        "round 1",
+        "round 2",
+        "round 3",
+        "round 4"
+      ],
+      "groupsPerRound": 3,
+      "groupSize": 3,
+      "schedule": [
+        [
+          [
+            "Orchid 1",
+            "Orchid 2",
+            "Orchid 6"
+          ],
+          [
+            "Orchid 3",
+            "Orchid 8",
+            "Orchid 9"
+          ],
+          [
+            "Orchid 4",
+            "Orchid 5",
+            "Orchid 7"
+          ]
+        ],
+        [
+          [
+            "Orchid 1",
+            "Orchid 5",
+            "Orchid 9"
+          ],
+          [
+            "Orchid 2",
+            "Orchid 4",
+            "Orchid 8"
+          ],
+          [
+            "Orchid 3",
+            "Orchid 6",
+            "Orchid 7"
+          ]
+        ],
+        [
+          [
+            "Orchid 1",
+            "Orchid 7",
+            "Orchid 8"
+          ],
+          [
+            "Orchid 2",
+            "Orchid 3",
+            "Orchid 5"
+          ],
+          [
+            "Orchid 4",
+            "Orchid 6",
+            "Orchid 9"
+          ]
+        ],
+        [
+          [
+            "Orchid 1",
+            "Orchid 3",
+            "Orchid 4"
+          ],
+          [
+            "Orchid 2",
+            "Orchid 7",
+            "Orchid 9"
+          ],
+          [
+            "Orchid 5",
+            "Orchid 6",
+            "Orchid 8"
+          ]
+        ]
+      ],
+      "repeatsPerRound": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "uniquePairs": 36
+    },
+    {
+      "input": {
+        "format": "pasted semicolon CSV",
+        "header": [
+          "name",
+          "label",
+          "score"
+        ],
+        "rows": [
+          [
+            "Orchid 1",
+            "A;track",
+            1
+          ],
+          [
+            "Orchid 2",
+            "B",
+            2
+          ],
+          [
+            "Orchid 3",
+            "A;track",
+            3
+          ],
+          [
+            "Orchid 4",
+            "B",
+            4
+          ],
+          [
+            "Orchid 5",
+            "A;track",
+            5
+          ],
+          [
+            "Orchid 6",
+            "B",
+            6
+          ],
+          [
+            "Orchid 7",
+            "A;track",
+            7
+          ],
+          [
+            "Orchid 8",
+            "B",
+            8
+          ],
+          [
+            "Orchid 9",
+            "A;track",
+            9
+          ],
+          [
+            "Orchid 10",
+            "B",
+            10
+          ],
+          [
+            "Orchid 11",
+            "A;track",
+            11
+          ],
+          [
+            "Orchid 12",
+            "B",
+            12
+          ],
+          [
+            "Orchid 13",
+            "A;track",
+            13
+          ],
+          [
+            "Orchid 14",
+            "B",
+            14
+          ],
+          [
+            "Orchid 15",
+            "A;track",
+            15
+          ],
+          [
+            "Orchid 16",
+            "B",
+            16
+          ]
+        ],
+        "quotedNamesAndLabels": true,
+        "priorityRowPresent": false,
+        "prioritySelectors": 2
+      },
+      "groupsPerRound": 4,
+      "groupSize": 4,
+      "schedule": [
+        [
+          [
+            "Orchid 1",
+            "Orchid 8",
+            "Orchid 11",
+            "Orchid 14"
+          ],
+          [
+            "Orchid 2",
+            "Orchid 5",
+            "Orchid 12",
+            "Orchid 15"
+          ],
+          [
+            "Orchid 3",
+            "Orchid 6",
+            "Orchid 9",
+            "Orchid 16"
+          ],
+          [
+            "Orchid 4",
+            "Orchid 7",
+            "Orchid 10",
+            "Orchid 13"
+          ]
+        ],
+        [
+          [
+            "Orchid 1",
+            "Orchid 4",
+            "Orchid 15",
+            "Orchid 16"
+          ],
+          [
+            "Orchid 2",
+            "Orchid 7",
+            "Orchid 9",
+            "Orchid 14"
+          ],
+          [
+            "Orchid 3",
+            "Orchid 10",
+            "Orchid 11",
+            "Orchid 12"
+          ],
+          [
+            "Orchid 5",
+            "Orchid 6",
+            "Orchid 8",
+            "Orchid 13"
+          ]
+        ],
+        [
+          [
+            "Orchid 1",
+            "Orchid 6",
+            "Orchid 7",
+            "Orchid 12"
+          ],
+          [
+            "Orchid 2",
+            "Orchid 11",
+            "Orchid 13",
+            "Orchid 16"
+          ],
+          [
+            "Orchid 3",
+            "Orchid 4",
+            "Orchid 5",
+            "Orchid 14"
+          ],
+          [
+            "Orchid 8",
+            "Orchid 9",
+            "Orchid 10",
+            "Orchid 15"
+          ]
+        ],
+        [
+          [
+            "Orchid 1",
+            "Orchid 2",
+            "Orchid 5",
+            "Orchid 10"
+          ],
+          [
+            "Orchid 3",
+            "Orchid 7",
+            "Orchid 8",
+            "Orchid 16"
+          ],
+          [
+            "Orchid 4",
+            "Orchid 9",
+            "Orchid 11",
+            "Orchid 12"
+          ],
+          [
+            "Orchid 6",
+            "Orchid 13",
+            "Orchid 14",
+            "Orchid 15"
+          ]
+        ],
+        [
+          [
+            "Orchid 1",
+            "Orchid 3",
+            "Orchid 9",
+            "Orchid 13"
+          ],
+          [
+            "Orchid 2",
+            "Orchid 4",
+            "Orchid 6",
+            "Orchid 8"
+          ],
+          [
+            "Orchid 5",
+            "Orchid 7",
+            "Orchid 11",
+            "Orchid 15"
+          ],
+          [
+            "Orchid 10",
+            "Orchid 12",
+            "Orchid 14",
+            "Orchid 16"
+          ]
+        ]
+      ],
+      "repeatsPerRound": [
+        0,
+        0,
+        0,
+        4,
+        4
+      ],
+      "uniquePairs": 112
+    }
+  ],
+  "requestChecks": {
+    "method": "Captured browser POST request body and JSON response. Searched for each synthetic fixture name marker and inspected submitted IDs and trait columns.",
+    "path": "/make-groups/json",
+    "namesFoundAnywhereInSolveRequestOrResponse": false,
+    "extraWorkbookSheetFoundInSolveRequestOrResponse": false,
+    "pasteNameOnly": {
+      "requestRows": [
+        [
+          "Full Name"
+        ],
+        [
+          "priority"
+        ],
+        [
+          "P1"
+        ],
+        [
+          "P2"
+        ]
+      ],
+      "responseHasNames": false
+    },
+    "pasteWithTraits": {
+      "requestRows": [
+        [
+          "name",
+          "label",
+          "score"
+        ],
+        [
+          "priority",
+          null,
+          null
+        ],
+        [
+          "P1",
+          "A;track",
+          1
+        ],
+        [
+          "P2",
+          "B",
+          2
+        ]
+      ],
+      "responseHasNames": false
+    },
+    "xlsx": {
+      "requestRows": [
+        [
+          "Full Name",
+          "Label",
+          "Score",
+          "must be together",
+          "must be apart"
+        ],
+        [
+          "priority",
+          1,
+          2,
+          null,
+          null
+        ],
+        [
+          "P1",
+          "A",
+          1,
+          "pair",
+          null
+        ],
+        [
+          "P2",
+          "B",
+          8,
+          "pair",
+          null
+        ]
+      ],
+      "responseHasNames": false
+    }
+  },
+  "editingAndExportCase": {
+    "workbookRows": [
+      [
+        "Full Name",
+        "Label",
+        "Score",
+        "must be together",
+        "must be apart"
+      ],
+      [
+        "priority",
+        1,
+        2,
+        null,
+        null
+      ],
+      [
+        "Bluebird One",
+        "A",
+        1,
+        "pair",
+        null
+      ],
+      [
+        "Bluebird Two",
+        "B",
+        8,
+        "pair",
+        null
+      ],
+      [
+        "Bluebird Three",
+        "A",
+        2,
+        null,
+        "split"
+      ],
+      [
+        "Bluebird Four",
+        "A",
+        3,
+        null,
+        "split"
+      ],
+      [
+        "Bluebird Five",
+        "A",
+        4,
+        null,
+        null
+      ],
+      [
+        "Bluebird Six",
+        "B",
+        5,
+        null,
+        null
+      ],
+      [
+        "Bluebird Seven",
+        "B",
+        6,
+        null,
+        null
+      ],
+      [
+        "Bluebird Eight",
+        "B",
+        7,
+        null,
+        null
+      ]
+    ],
+    "secondSheet": {
+      "name": "notes",
+      "value": "FixtureKeepLocal"
+    },
+    "initialGroups": [
+      [
+        "Bluebird One",
+        "Bluebird Two",
+        "Bluebird Four",
+        "Bluebird Seven"
+      ],
+      [
+        "Bluebird Three",
+        "Bluebird Five",
+        "Bluebird Six",
+        "Bluebird Eight"
+      ]
+    ],
+    "memberMoved": "Bluebird One",
+    "editedGroups": [
+      [
+        "Bluebird Two",
+        "Bluebird Four",
+        "Bluebird Seven"
+      ],
+      [
+        "Bluebird One",
+        "Bluebird Three",
+        "Bluebird Five",
+        "Bluebird Six",
+        "Bluebird Eight"
+      ]
+    ],
+    "verifiedBothDragAndMenu": true,
+    "editMessages": [
+      "You moved 1 person. Balance score Label 100.0 → 75.0; Score 100.0 → 56.2. The downloads include your changes.",
+      "Warning: Bluebird One and Bluebird Two must be together but are now in groups 1 and 2.",
+      "Warning: Group 1 now has 3 people; the solved groups had 4.",
+      "Warning: Group 2 now has 5 people; the solved groups had 4."
+    ],
+    "verifiedUndo": true,
+    "formatsMatchingEditedGroups": [
+      "CSV",
+      "Excel",
+      "clipboard text",
+      "browser-printed PDF"
+    ],
+    "excelSheets": [
+      "people",
+      "notes",
+      "groups",
+      "balance"
+    ],
+    "numericNormalizedDeviation": 0.4375
+  },
+  "limits": [
+    "The tested browser was current Chrome with JavaScript enabled.",
+    "The full-workbook fallback is documented. Retention and separate authorized integrations were outside this test.",
+    "Repeat counts reflect these tested fixtures. The form did not expose a hard encounter cap."
+  ]
+}

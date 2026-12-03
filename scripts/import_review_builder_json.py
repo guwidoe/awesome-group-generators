@@ -313,6 +313,8 @@ This repository publishes a review dataset, scoring methodology, correction work
 - [`data/review-evidence/market-review-2026-11-03.json`](./data/review-evidence/market-review-2026-11-03.json) — live test cases and records for those updates
 - [`docs/ISSUE_REVIEWS_2026-12-02.md`](./docs/ISSUE_REVIEWS_2026-12-02.md) — BeGoodTool regression retest and Balanced Group Maker review for issues #7 and #8
 - [`data/review-evidence/issue-reviews-2026-12-02.json`](./data/review-evidence/issue-reviews-2026-12-02.json) — synthetic inputs, measured assignments, and export checks
+- [`docs/BALANCED_GROUP_MAKER_REVIEW_2026-12-03.md`](./docs/BALANCED_GROUP_MAKER_REVIEW_2026-12-03.md) — pasted rosters, repeat avoidance, roster privacy, and editing for issue #9
+- [`data/review-evidence/balanced-group-maker-2026-12-03.json`](./data/review-evidence/balanced-group-maker-2026-12-03.json) — synthetic schedules, request checks, and edited export evidence
 - [`data/review-evidence/interaction-features-2026-09-23.json`](./data/review-evidence/interaction-features-2026-09-23.json) — per-tool support evidence for those three features
 
 Current export: **{meta['toolCount']} tools**, base review-builder revision **{meta.get('sourceRevisionId')}**, exported **{meta['exportedAt']}**.

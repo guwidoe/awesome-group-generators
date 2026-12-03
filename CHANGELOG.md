@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-03
+
+- Re-reviewed Balanced Group Maker for issue #9 and raised it from 4.0 to 4.3. Verified pasted rosters, browser-side name substitution, sequential rotations, manual editing, and local exports. [Updated review](./docs/BALANCED_GROUP_MAKER_REVIEW_2026-12-03.md)
+
 ## 2026-12-02
 
 - Re-reviewed Uniform Group Creator and raised its overall score from 4.3 to 4.4. The rotation benchmark records successful zero-repeat cases and repeats produced with the strict per-round setting enabled. [Updated review](./docs/UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md)

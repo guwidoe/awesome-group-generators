@@ -33,9 +33,11 @@ This repository publishes a review dataset, scoring methodology, correction work
 - [`data/review-evidence/market-review-2026-11-03.json`](./data/review-evidence/market-review-2026-11-03.json) — live test cases and records for those updates
 - [`docs/ISSUE_REVIEWS_2026-12-02.md`](./docs/ISSUE_REVIEWS_2026-12-02.md) — BeGoodTool regression retest and Balanced Group Maker review for issues #7 and #8
 - [`data/review-evidence/issue-reviews-2026-12-02.json`](./data/review-evidence/issue-reviews-2026-12-02.json) — synthetic inputs, measured assignments, and export checks
+- [`docs/BALANCED_GROUP_MAKER_REVIEW_2026-12-03.md`](./docs/BALANCED_GROUP_MAKER_REVIEW_2026-12-03.md) — pasted rosters, repeat avoidance, roster privacy, and editing for issue #9
+- [`data/review-evidence/balanced-group-maker-2026-12-03.json`](./data/review-evidence/balanced-group-maker-2026-12-03.json) — synthetic schedules, request checks, and edited export evidence
 - [`data/review-evidence/interaction-features-2026-09-23.json`](./data/review-evidence/interaction-features-2026-09-23.json) — per-tool support evidence for those three features
 
-Current export: **511 tools**, base review-builder revision **552**, exported **2026-12-02T11:04:04+00:00**.
+Current export: **511 tools**, base review-builder revision **552**, exported **2026-12-03T11:50:46+00:00**.
 
 ## Related and out-of-scope resources
 
@@ -67,17 +69,17 @@ The shortlists below show three candidates per use case so readers can compare l
 | 1 | [GroupMixer](https://www.groupmixer.app) | 4.7 | Almost every group generation usecase | multi-round, constraints, privacy-friendly, strong-exports |
 | 2 | [ChatGPT Pro Extended Reasoning](https://chatgpt.com/plans/pro/) | 4.5 | Complex natural-language grouping drafts when cost and verification are acceptable | multi-round, constraints, strong-exports, ai-assisted |
 | 3 | [Uniform Group Creator](https://uniformgroupcreator.com/) | 4.4 | Browser-local multi-attribute balancing, sequential rotations, and live reveal or drafting | multi-round, constraints, strong-exports |
-| 4 | [Social Golfer Online](https://socialgolfer.online/) | 4.3 | Golf leagues, trips, tournaments, and other multi-round schedules where avoiding repeat pairings matters | multi-round, constraints, strong-exports |
-| 5 | [TourneyCard Golf Randomizer](https://tourneycard.com/) | 4.3 | Social-golfer-style golf schedule optimizer with repeat diagnostics, partner preferences, and Excel/Markdown output | multi-round, constraints, strong-exports |
-| 6 | [Clever Groups](https://clevergroups.com/try/group-generator) | 4.2 | Preference-based classroom, camp, event, and accommodation grouping | constraints, self-join, strong-exports |
-| 7 | [Balanced Random Team Maker / Hobbada](https://hobbada.github.io/en/) | 4.1 | Multilingual browser team maker with ability balancing, keep-apart, keep-together, and captains | constraints |
-| 8 | [CATME Team-Maker](https://info.catme.org/features/team-maker/) | 4.1 | Criterion-based student team formation with weighted instructor survey criteria | constraints |
-| 9 | [ClassroomGroupGenerator.com](https://classroomgroupgenerator.com/) | 4.1 | Teachers who want browser-saved rosters, constraints, presentation mode, and classroom-tool integration | constraints, strong-exports |
-| 10 | [Group Balancer](https://groupbalancer.com/) | 4.1 | Reusable group generator with bags, multi-person slips, custom group sizes, editing, sharing, and history | constraints |
-| 11 | [gruepr](https://github.com/gruepr/gruepr) | 4.1 | Open-source optimized student-team formation from survey/CSV data | constraints, strong-exports |
-| 12 | [TeamBracket Generator](https://teambracketgenerator.com/) | 4.1 | Browser-local random/skill-balanced teams plus printable tournament brackets | privacy-friendly, strong-exports |
-| 13 | [Visimon Breakout Room Generator Lite](https://www.visimon.de/breakout-room-generator-lite/) | 4.1 | Repeat-aware breakout groups across several rounds with encounter reporting | multi-round, privacy-friendly |
-| 14 | [Balanced Group Maker](https://group-maker.kindoflost.com/) | 4 | Spreadsheet-based group balancing with weighted traits and hard pair rules | constraints, strong-exports |
+| 4 | [Balanced Group Maker](https://group-maker.kindoflost.com/) | 4.3 | Spreadsheet-based group balancing, weighted traits, and sequential rotations | multi-round, constraints, strong-exports |
+| 5 | [Social Golfer Online](https://socialgolfer.online/) | 4.3 | Golf leagues, trips, tournaments, and other multi-round schedules where avoiding repeat pairings matters | multi-round, constraints, strong-exports |
+| 6 | [TourneyCard Golf Randomizer](https://tourneycard.com/) | 4.3 | Social-golfer-style golf schedule optimizer with repeat diagnostics, partner preferences, and Excel/Markdown output | multi-round, constraints, strong-exports |
+| 7 | [Clever Groups](https://clevergroups.com/try/group-generator) | 4.2 | Preference-based classroom, camp, event, and accommodation grouping | constraints, self-join, strong-exports |
+| 8 | [Balanced Random Team Maker / Hobbada](https://hobbada.github.io/en/) | 4.1 | Multilingual browser team maker with ability balancing, keep-apart, keep-together, and captains | constraints |
+| 9 | [CATME Team-Maker](https://info.catme.org/features/team-maker/) | 4.1 | Criterion-based student team formation with weighted instructor survey criteria | constraints |
+| 10 | [ClassroomGroupGenerator.com](https://classroomgroupgenerator.com/) | 4.1 | Teachers who want browser-saved rosters, constraints, presentation mode, and classroom-tool integration | constraints, strong-exports |
+| 11 | [Group Balancer](https://groupbalancer.com/) | 4.1 | Reusable group generator with bags, multi-person slips, custom group sizes, editing, sharing, and history | constraints |
+| 12 | [gruepr](https://github.com/gruepr/gruepr) | 4.1 | Open-source optimized student-team formation from survey/CSV data | constraints, strong-exports |
+| 13 | [TeamBracket Generator](https://teambracketgenerator.com/) | 4.1 | Browser-local random/skill-balanced teams plus printable tournament brackets | privacy-friendly, strong-exports |
+| 14 | [Visimon Breakout Room Generator Lite](https://www.visimon.de/breakout-room-generator-lite/) | 4.1 | Repeat-aware breakout groups across several rounds with encounter reporting | multi-round, privacy-friendly |
 | 15 | [Barasu-kun](https://yto.github.io/barasu/barasukun.html) | 4 | Japanese repeated grouping with low repeat co-member overlap | multi-round, privacy-friendly |
 | 16 | [Educatarea Random Group Generator](https://educatarea.com/random-group-generator/) | 4 | Teachers who need roles, restrictions, multiple pools, history, PDF, and print without an account | constraints, strong-exports |
 | 17 | [Good-Enough Golfers](https://goodenoughgolfers.com/) | 4 | Simple social-golfer-style multi-round schedules | multi-round, constraints, privacy-friendly, strong-exports |
@@ -92,17 +94,17 @@ The shortlists below show three candidates per use case so readers can compare l
 | 1 | [GroupMixer](https://www.groupmixer.app) | 4.7 | Almost every group generation usecase | multi-round, constraints, privacy-friendly, strong-exports |
 | 2 | [ChatGPT Pro Extended Reasoning](https://chatgpt.com/plans/pro/) | 4.5 | Complex natural-language grouping drafts when cost and verification are acceptable | multi-round, constraints, strong-exports, ai-assisted |
 | 3 | [Uniform Group Creator](https://uniformgroupcreator.com/) | 4.4 | Browser-local multi-attribute balancing, sequential rotations, and live reveal or drafting | multi-round, constraints, strong-exports |
-| 4 | [Social Golfer Online](https://socialgolfer.online/) | 4.3 | Golf leagues, trips, tournaments, and other multi-round schedules where avoiding repeat pairings matters | multi-round, constraints, strong-exports |
-| 5 | [TourneyCard Golf Randomizer](https://tourneycard.com/) | 4.3 | Social-golfer-style golf schedule optimizer with repeat diagnostics, partner preferences, and Excel/Markdown output | multi-round, constraints, strong-exports |
-| 6 | [Clever Groups](https://clevergroups.com/try/group-generator) | 4.2 | Preference-based classroom, camp, event, and accommodation grouping | constraints, self-join, strong-exports |
-| 7 | [Balanced Random Team Maker / Hobbada](https://hobbada.github.io/en/) | 4.1 | Multilingual browser team maker with ability balancing, keep-apart, keep-together, and captains | constraints |
-| 8 | [CATME Team-Maker](https://info.catme.org/features/team-maker/) | 4.1 | Criterion-based student team formation with weighted instructor survey criteria | constraints |
-| 9 | [ClassroomGroupGenerator.com](https://classroomgroupgenerator.com/) | 4.1 | Teachers who want browser-saved rosters, constraints, presentation mode, and classroom-tool integration | constraints, strong-exports |
-| 10 | [Group Balancer](https://groupbalancer.com/) | 4.1 | Reusable group generator with bags, multi-person slips, custom group sizes, editing, sharing, and history | constraints |
-| 11 | [gruepr](https://github.com/gruepr/gruepr) | 4.1 | Open-source optimized student-team formation from survey/CSV data | constraints, strong-exports |
-| 12 | [TeamBracket Generator](https://teambracketgenerator.com/) | 4.1 | Browser-local random/skill-balanced teams plus printable tournament brackets | privacy-friendly, strong-exports |
-| 13 | [Visimon Breakout Room Generator Lite](https://www.visimon.de/breakout-room-generator-lite/) | 4.1 | Repeat-aware breakout groups across several rounds with encounter reporting | multi-round, privacy-friendly |
-| 14 | [Balanced Group Maker](https://group-maker.kindoflost.com/) | 4 | Spreadsheet-based group balancing with weighted traits and hard pair rules | constraints, strong-exports |
+| 4 | [Balanced Group Maker](https://group-maker.kindoflost.com/) | 4.3 | Spreadsheet-based group balancing, weighted traits, and sequential rotations | multi-round, constraints, strong-exports |
+| 5 | [Social Golfer Online](https://socialgolfer.online/) | 4.3 | Golf leagues, trips, tournaments, and other multi-round schedules where avoiding repeat pairings matters | multi-round, constraints, strong-exports |
+| 6 | [TourneyCard Golf Randomizer](https://tourneycard.com/) | 4.3 | Social-golfer-style golf schedule optimizer with repeat diagnostics, partner preferences, and Excel/Markdown output | multi-round, constraints, strong-exports |
+| 7 | [Clever Groups](https://clevergroups.com/try/group-generator) | 4.2 | Preference-based classroom, camp, event, and accommodation grouping | constraints, self-join, strong-exports |
+| 8 | [Balanced Random Team Maker / Hobbada](https://hobbada.github.io/en/) | 4.1 | Multilingual browser team maker with ability balancing, keep-apart, keep-together, and captains | constraints |
+| 9 | [CATME Team-Maker](https://info.catme.org/features/team-maker/) | 4.1 | Criterion-based student team formation with weighted instructor survey criteria | constraints |
+| 10 | [ClassroomGroupGenerator.com](https://classroomgroupgenerator.com/) | 4.1 | Teachers who want browser-saved rosters, constraints, presentation mode, and classroom-tool integration | constraints, strong-exports |
+| 11 | [Group Balancer](https://groupbalancer.com/) | 4.1 | Reusable group generator with bags, multi-person slips, custom group sizes, editing, sharing, and history | constraints |
+| 12 | [gruepr](https://github.com/gruepr/gruepr) | 4.1 | Open-source optimized student-team formation from survey/CSV data | constraints, strong-exports |
+| 13 | [TeamBracket Generator](https://teambracketgenerator.com/) | 4.1 | Browser-local random/skill-balanced teams plus printable tournament brackets | privacy-friendly, strong-exports |
+| 14 | [Visimon Breakout Room Generator Lite](https://www.visimon.de/breakout-room-generator-lite/) | 4.1 | Repeat-aware breakout groups across several rounds with encounter reporting | multi-round, privacy-friendly |
 | 15 | [Barasu-kun](https://yto.github.io/barasu/barasukun.html) | 4 | Japanese repeated grouping with low repeat co-member overlap | multi-round, privacy-friendly |
 | 16 | [Educatarea Random Group Generator](https://educatarea.com/random-group-generator/) | 4 | Teachers who need roles, restrictions, multiple pools, history, PDF, and print without an account | constraints, strong-exports |
 | 17 | [Good-Enough Golfers](https://goodenoughgolfers.com/) | 4 | Simple social-golfer-style multi-round schedules | multi-round, constraints, privacy-friendly, strong-exports |

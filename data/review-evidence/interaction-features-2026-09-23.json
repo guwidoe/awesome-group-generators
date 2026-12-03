@@ -1,6 +1,6 @@
 {
   "date": "2026-09-23",
-  "description": "Full 503-tool review of live group interaction and manual result editing; see docs/INTERACTION_FEATURE_AUDIT_2026-09-23.md. Three 2026-10-01 market additions were subsequently reviewed and added with rank updates. Uniform Group Creator was live-reviewed and added on 2026-10-08 with rank updates. Visora, Pick & Shuffle, and Peabody Teach were live-reviewed and incorporated on 2026-11-03, with rank updates. Balanced Group Maker was added on 2026-12-02 and BeGoodTool was retested with a verified manual edit and export. Uniform Group Creator gained verified reveal and draft support in the 2026-12-02 retest.",
+  "description": "Full 503-tool review of live group interaction and manual result editing; see docs/INTERACTION_FEATURE_AUDIT_2026-09-23.md. Three 2026-10-01 market additions were subsequently reviewed and added with rank updates. Uniform Group Creator was live-reviewed and added on 2026-10-08 with rank updates. Visora, Pick & Shuffle, and Peabody Teach were live-reviewed and incorporated on 2026-11-03, with rank updates. Balanced Group Maker was added on 2026-12-02 and BeGoodTool was retested with a verified manual edit and export. Uniform Group Creator gained verified reveal and draft support in the 2026-12-02 retest. Balanced Group Maker gained verified manual post-generation editing in the 2026-12-03 retest.",
   "fields": [
     "Progressive group reveal",
     "Interactive assignment process",
@@ -89,8 +89,35 @@
       "confidence": "high"
     },
     {
-      "id": "social-golfer-online",
+      "id": "balanced-group-maker",
       "rank": 4,
+      "features": {
+        "Progressive group reveal": "no",
+        "Interactive assignment process": "no",
+        "Manual post-generation editing": "yes"
+      },
+      "evidence": {
+        "Progressive group reveal": {
+          "basis": "live",
+          "url": "https://group-maker.kindoflost.com/",
+          "note": "2026-12-03 retest: selecting a round shows its complete assignment immediately."
+        },
+        "Interactive assignment process": {
+          "basis": "live",
+          "url": "https://group-maker.kindoflost.com/",
+          "note": "2026-12-03 retest: the solver generates complete assignments. Changing an already assigned member is a manual edit."
+        },
+        "Manual post-generation editing": {
+          "basis": "live",
+          "url": "https://group-maker.kindoflost.com/",
+          "note": "2026-12-03 retest: moved a member through the name menu and through drag-and-drop. The change updated balance and warnings, appeared in CSV and XLSX, and could be undone."
+        }
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "social-golfer-online",
+      "rank": 5,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -117,7 +144,7 @@
     },
     {
       "id": "tourneycard-golf-randomizer",
-      "rank": 5,
+      "rank": 6,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -144,7 +171,7 @@
     },
     {
       "id": "clever-groups",
-      "rank": 6,
+      "rank": 7,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -171,7 +198,7 @@
     },
     {
       "id": "balanced-random-team-maker-hobbada",
-      "rank": 7,
+      "rank": 8,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -198,7 +225,7 @@
     },
     {
       "id": "catme-team-maker",
-      "rank": 8,
+      "rank": 9,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -225,7 +252,7 @@
     },
     {
       "id": "classroomgroupgenerator-com",
-      "rank": 9,
+      "rank": 10,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -252,7 +279,7 @@
     },
     {
       "id": "group-balancer",
-      "rank": 10,
+      "rank": 11,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -279,7 +306,7 @@
     },
     {
       "id": "gruepr",
-      "rank": 11,
+      "rank": 12,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -306,7 +333,7 @@
     },
     {
       "id": "teambracket-generator",
-      "rank": 12,
+      "rank": 13,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -333,7 +360,7 @@
     },
     {
       "id": "visimon-breakout-room-generator-lite",
-      "rank": 13,
+      "rank": 14,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -354,33 +381,6 @@
           "basis": "no-visible-support",
           "url": "https://www.visimon.de/breakout-room-generator-lite/",
           "note": "Reviewed workflow covers roster/settings, group generation, and result actions, but no post-generation move/swap control is documented."
-        }
-      },
-      "confidence": "high"
-    },
-    {
-      "id": "balanced-group-maker",
-      "rank": 14,
-      "features": {
-        "Progressive group reveal": "no",
-        "Interactive assignment process": "no",
-        "Manual post-generation editing": "no"
-      },
-      "evidence": {
-        "Progressive group reveal": {
-          "basis": "live",
-          "url": "https://group-maker.kindoflost.com/",
-          "note": "The completed groups appeared together in the response to the workbook upload."
-        },
-        "Interactive assignment process": {
-          "basis": "live",
-          "url": "https://group-maker.kindoflost.com/",
-          "note": "Submitting the form assigned the full roster without successive placement actions."
-        },
-        "Manual post-generation editing": {
-          "basis": "live",
-          "url": "https://group-maker.kindoflost.com/",
-          "note": "The returned result showed membership and a workbook export without a member move or swap control."
         }
       },
       "confidence": "high"

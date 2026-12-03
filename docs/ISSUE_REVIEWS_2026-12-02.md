@@ -17,6 +17,8 @@ A separate six-person case confirmed that moving a member between groups changed
 
 ## Balanced Group Maker
 
+This section records the initial release tested on December 2. See the [December 3 re-review](./BALANCED_GROUP_MAKER_REVIEW_2026-12-03.md) for the current features, privacy behavior, and score.
+
 The standalone web form accepts a formatted `.xlsx` roster and takes a group count or a shared size range. Its documented mixed-integer solver balances categorical counts and numeric averages, with trait priorities and hard pair rules. The author’s 30-person sample produced six groups of five, kept the three linked students together, and placed all three students with the separation code into different groups. [Issue #8](https://github.com/guwidoe/awesome-group-generators/issues/8) · [Live tool](https://group-maker.kindoflost.com/)
 
 An independent eight-person workbook produced two groups of four with **two A and two B labels each** and a **4.5 score average** in each group. Both pair rules held. A ten-person workbook with sizes limited to three or four yielded **4/3/3** groups. Contradictory pair rules returned an explicit error naming the conflict and produced no assignment. The downloaded workbook contained the original roster plus `groups` and `balance` tabs, and the balance figures agreed with the independently calculated results.
