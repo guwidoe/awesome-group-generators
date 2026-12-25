@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-25
+
+- Reviewed and added three submitted tools from issues #10, #11, and #12: MySpinWheel Random Team Generator (3.1), Roll and Pick Team Picker (2.9), and SpinTheWheel.date Random Team Generator (2.5).
+- Verified splitting behavior, attendance exclusions, CSV/copy/print exports, interactive wheel picking on MySpinWheel, opt-in analytics on Roll and Pick, and undisclosed third-party analytics/session-replay trackers on SpinTheWheel.date.
+- Updated the 514-tool catalog, rankings, CSV, interaction evidence, and GitHub Pages explorer. [Review of issues #10–#12](./docs/ISSUE_REVIEWS_2026-12-25.md)
+
 ## 2026-12-03
 
 - Re-reviewed Balanced Group Maker for issue #9 and raised it from 4.0 to 4.3. Verified pasted rosters, browser-side name substitution, sequential rotations, manual editing, and local exports. [Updated review](./docs/BALANCED_GROUP_MAKER_REVIEW_2026-12-03.md)

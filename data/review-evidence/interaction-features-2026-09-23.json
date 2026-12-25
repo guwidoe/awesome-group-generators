@@ -1,6 +1,6 @@
 {
   "date": "2026-09-23",
-  "description": "Full 503-tool review of live group interaction and manual result editing; see docs/INTERACTION_FEATURE_AUDIT_2026-09-23.md. Three 2026-10-01 market additions were subsequently reviewed and added with rank updates. Uniform Group Creator was live-reviewed and added on 2026-10-08 with rank updates. Visora, Pick & Shuffle, and Peabody Teach were live-reviewed and incorporated on 2026-11-03, with rank updates. Balanced Group Maker was added on 2026-12-02 and BeGoodTool was retested with a verified manual edit and export. Uniform Group Creator gained verified reveal and draft support in the 2026-12-02 retest. Balanced Group Maker gained verified manual post-generation editing in the 2026-12-03 retest.",
+  "description": "Full 503-tool review of live group interaction and manual result editing; see docs/INTERACTION_FEATURE_AUDIT_2026-09-23.md. Three 2026-10-01 market additions were subsequently reviewed and added with rank updates. Uniform Group Creator was live-reviewed and added on 2026-10-08 with rank updates. Visora, Pick & Shuffle, and Peabody Teach were live-reviewed and incorporated on 2026-11-03, with rank updates. Balanced Group Maker was added on 2026-12-02 and BeGoodTool was retested with a verified manual edit and export. Uniform Group Creator gained verified reveal and draft support in the 2026-12-02 retest. Balanced Group Maker gained verified manual post-generation editing in the 2026-12-03 retest. MySpinWheel Random Team Generator, Roll and Pick Team Picker, and SpinTheWheel.date Random Team Generator were live-reviewed and added on 2026-12-25 with rank updates.",
   "fields": [
     "Progressive group reveal",
     "Interactive assignment process",
@@ -5921,8 +5921,35 @@
       "confidence": "high"
     },
     {
-      "id": "pickerkit-team-picker",
+      "id": "myspinwheel-random-team-generator",
       "rank": 220,
+      "features": {
+        "Progressive group reveal": "no",
+        "Interactive assignment process": "yes",
+        "Manual post-generation editing": "no"
+      },
+      "evidence": {
+        "Progressive group reveal": {
+          "basis": "live",
+          "url": "https://myspinwheel.io/random-team-generator",
+          "note": "2026-12-25 live review: one-step Generate teams displays all generated teams together; Spin for teams is an interactive spin-by-spin assignment process rather than a staged reveal of a precomputed split."
+        },
+        "Interactive assignment process": {
+          "basis": "live",
+          "url": "https://myspinwheel.io/random-team-generator",
+          "note": "2026-12-25 live review: Spin for teams opened a Picking Teams panel and spun four wheel picks one by one, assigning Cy and Di to Red team and Bo and Ada to Blue team alternately with undo and Show teams controls."
+        },
+        "Manual post-generation editing": {
+          "basis": "live",
+          "url": "https://myspinwheel.io/random-team-generator",
+          "note": "2026-12-25 live review: result view offers Shuffle teams again, Undo last shuffle, Copy, CSV, and Print, with no move or swap controls between generated teams."
+        }
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "pickerkit-team-picker",
+      "rank": 221,
       "features": {
         "Progressive group reveal": "yes",
         "Interactive assignment process": "no",
@@ -5949,7 +5976,7 @@
     },
     {
       "id": "randgenerator-random-group-generator",
-      "rank": 221,
+      "rank": 222,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -5976,7 +6003,7 @@
     },
     {
       "id": "randomly-random-group-generator",
-      "rank": 222,
+      "rank": 223,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6003,7 +6030,7 @@
     },
     {
       "id": "randtools-random-team-generator",
-      "rank": 223,
+      "rank": 224,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6030,7 +6057,7 @@
     },
     {
       "id": "shibutz-random-group-generator",
-      "rank": 224,
+      "rank": 225,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6057,7 +6084,7 @@
     },
     {
       "id": "simplewoody-team-generator",
-      "rank": 225,
+      "rank": 226,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6084,7 +6111,7 @@
     },
     {
       "id": "team-balancer-generic-team-balance",
-      "rank": 226,
+      "rank": 227,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6111,7 +6138,7 @@
     },
     {
       "id": "toolnest-random-team-generator",
-      "rank": 227,
+      "rank": 228,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6138,7 +6165,7 @@
     },
     {
       "id": "turbotoolkit-split-list-into-groups",
-      "rank": 228,
+      "rank": 229,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6165,7 +6192,7 @@
     },
     {
       "id": "utils-fun-random-grouping",
-      "rank": 229,
+      "rank": 230,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6192,7 +6219,7 @@
     },
     {
       "id": "uu-online-random-group-tool",
-      "rank": 230,
+      "rank": 231,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6219,7 +6246,7 @@
     },
     {
       "id": "wheelofnames-net-team-picker",
-      "rank": 231,
+      "rank": 232,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6246,7 +6273,7 @@
     },
     {
       "id": "a-fitz-group-generator",
-      "rank": 232,
+      "rank": 233,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6273,7 +6300,7 @@
     },
     {
       "id": "abcdtools-team-generator",
-      "rank": 233,
+      "rank": 234,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6300,7 +6327,7 @@
     },
     {
       "id": "ai-random-generator-team-generator",
-      "rank": 234,
+      "rank": 235,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6327,7 +6354,7 @@
     },
     {
       "id": "animyjob-cr-ateur-de-badges-quipes",
-      "rank": 235,
+      "rank": 236,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6354,7 +6381,7 @@
     },
     {
       "id": "betext-random-team-generator",
-      "rank": 236,
+      "rank": 237,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6381,7 +6408,7 @@
     },
     {
       "id": "camp-chieflings-teamgen-360",
-      "rank": 237,
+      "rank": 238,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6408,7 +6435,7 @@
     },
     {
       "id": "chatgpt-free-version",
-      "rank": 238,
+      "rank": 239,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6435,7 +6462,7 @@
     },
     {
       "id": "chirag-mehta-team-maker",
-      "rank": 239,
+      "rank": 240,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6462,7 +6489,7 @@
     },
     {
       "id": "cindergpt-random-team-generator",
-      "rank": 240,
+      "rank": 241,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6489,7 +6516,7 @@
     },
     {
       "id": "coda-random-team-generator-template",
-      "rank": 241,
+      "rank": 242,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6516,7 +6543,7 @@
     },
     {
       "id": "converterpanda-random-group-generator",
-      "rank": 242,
+      "rank": 243,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6543,7 +6570,7 @@
     },
     {
       "id": "decodeit-random-team-generator",
-      "rank": 243,
+      "rank": 244,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6570,7 +6597,7 @@
     },
     {
       "id": "diceflipper-team-generator",
-      "rank": 244,
+      "rank": 245,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6597,7 +6624,7 @@
     },
     {
       "id": "diverse-group-generation",
-      "rank": 245,
+      "rank": 246,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6624,7 +6651,7 @@
     },
     {
       "id": "djplaner-groupgenerator",
-      "rank": 246,
+      "rank": 247,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6651,7 +6678,7 @@
     },
     {
       "id": "edu4-random-group-generator",
-      "rank": 247,
+      "rank": 248,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6678,7 +6705,7 @@
     },
     {
       "id": "eliteai-tools-random-team-generator",
-      "rank": 248,
+      "rank": 249,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6705,7 +6732,7 @@
     },
     {
       "id": "emfls-random-team-generator",
-      "rank": 249,
+      "rank": 250,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6732,7 +6759,7 @@
     },
     {
       "id": "fatewheel-team-generator",
-      "rank": 250,
+      "rank": 251,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6759,7 +6786,7 @@
     },
     {
       "id": "generatorliczb-losowanie-z-listy",
-      "rank": 251,
+      "rank": 252,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6786,7 +6813,7 @@
     },
     {
       "id": "glima-ai-random-pair-generator",
-      "rank": 252,
+      "rank": 253,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6813,7 +6840,7 @@
     },
     {
       "id": "golf-captains",
-      "rank": 253,
+      "rank": 254,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6840,7 +6867,7 @@
     },
     {
       "id": "ice-breaker-game-group-generator",
-      "rank": 254,
+      "rank": 255,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6867,7 +6894,7 @@
     },
     {
       "id": "inyourleague-secret-santa-team-generator",
-      "rank": 255,
+      "rank": 256,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6894,7 +6921,7 @@
     },
     {
       "id": "jarvisbox-team-picker",
-      "rank": 256,
+      "rank": 257,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6921,7 +6948,7 @@
     },
     {
       "id": "lekktura-random-name-picker-group-maker",
-      "rank": 257,
+      "rank": 258,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6948,7 +6975,7 @@
     },
     {
       "id": "letsrandomize-random-team-generator",
-      "rank": 258,
+      "rank": 259,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -6975,7 +7002,7 @@
     },
     {
       "id": "maak-groepjes",
-      "rank": 259,
+      "rank": 260,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7002,7 +7029,7 @@
     },
     {
       "id": "myaiutility-team-generator",
-      "rank": 260,
+      "rank": 261,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7029,7 +7056,7 @@
     },
     {
       "id": "nacho-caballero-random-group-generator",
-      "rank": 261,
+      "rank": 262,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7056,7 +7083,7 @@
     },
     {
       "id": "notchtools-team-maker",
-      "rank": 262,
+      "rank": 263,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7083,7 +7110,7 @@
     },
     {
       "id": "pandos-team-generator",
-      "rank": 263,
+      "rank": 264,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7110,7 +7137,7 @@
     },
     {
       "id": "partyplay-team-generator",
-      "rank": 264,
+      "rank": 265,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7137,7 +7164,7 @@
     },
     {
       "id": "penguin-tools-team-generator",
-      "rank": 265,
+      "rank": 266,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7164,7 +7191,7 @@
     },
     {
       "id": "pickrandom-online-random-team-generator",
-      "rank": 266,
+      "rank": 267,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7191,7 +7218,7 @@
     },
     {
       "id": "pyslackrandomcoffee",
-      "rank": 267,
+      "rank": 268,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7218,7 +7245,7 @@
     },
     {
       "id": "quick-pick-team-generator",
-      "rank": 268,
+      "rank": 269,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7245,7 +7272,7 @@
     },
     {
       "id": "randly-group-generator",
-      "rank": 269,
+      "rank": 270,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7272,7 +7299,7 @@
     },
     {
       "id": "random-peak-cr-ation-de-groupes",
-      "rank": 270,
+      "rank": 271,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7299,7 +7326,7 @@
     },
     {
       "id": "randomgenerator-one-random-generator-pairs",
-      "rank": 271,
+      "rank": 272,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7326,7 +7353,7 @@
     },
     {
       "id": "roulette-rush-team-generator",
-      "rank": 272,
+      "rank": 273,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7353,7 +7380,7 @@
     },
     {
       "id": "ruletaa-random-team-generator",
-      "rank": 273,
+      "rank": 274,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7380,7 +7407,7 @@
     },
     {
       "id": "simple-toolz-random-group-generator",
-      "rank": 274,
+      "rank": 275,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7407,7 +7434,7 @@
     },
     {
       "id": "spinnchoose-random-team-generator",
-      "rank": 275,
+      "rank": 276,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7434,7 +7461,7 @@
     },
     {
       "id": "spinofluck-team-picker-wheel",
-      "rank": 276,
+      "rank": 277,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7461,7 +7488,7 @@
     },
     {
       "id": "spreadsheetplanet-random-group-generator",
-      "rank": 277,
+      "rank": 278,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7488,7 +7515,7 @@
     },
     {
       "id": "steven-mi-group-generator",
-      "rank": 278,
+      "rank": 279,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7515,7 +7542,7 @@
     },
     {
       "id": "teacherworksheetgenerator-student-group-generator",
-      "rank": 279,
+      "rank": 280,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7542,7 +7569,7 @@
     },
     {
       "id": "top-teacher-group-maker-digi-tool",
-      "rank": 280,
+      "rank": 281,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7569,7 +7596,7 @@
     },
     {
       "id": "utility-tools-random-team-generator",
-      "rank": 281,
+      "rank": 282,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7596,7 +7623,7 @@
     },
     {
       "id": "utilitynestai-team-generator",
-      "rank": 282,
+      "rank": 283,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7623,7 +7650,7 @@
     },
     {
       "id": "wheelplay-team-picker-wheel",
-      "rank": 283,
+      "rank": 284,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7650,7 +7677,7 @@
     },
     {
       "id": "wtools-random-team-generator",
-      "rank": 284,
+      "rank": 285,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7677,7 +7704,7 @@
     },
     {
       "id": "alltools-dev-random-team-generator",
-      "rank": 285,
+      "rank": 286,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7704,7 +7731,7 @@
     },
     {
       "id": "classroom-group-online-group-generator",
-      "rank": 286,
+      "rank": 287,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7731,7 +7758,7 @@
     },
     {
       "id": "decidehub-team-generator",
-      "rank": 287,
+      "rank": 288,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7758,7 +7785,7 @@
     },
     {
       "id": "decisionflip-team-picker",
-      "rank": 288,
+      "rank": 289,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7785,7 +7812,7 @@
     },
     {
       "id": "findutils-random-picker-team-mode",
-      "rank": 289,
+      "rank": 290,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7812,7 +7839,7 @@
     },
     {
       "id": "funrandompickers-random-team-generator",
-      "rank": 290,
+      "rank": 291,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7839,7 +7866,7 @@
     },
     {
       "id": "funtospin-team-generator",
-      "rank": 291,
+      "rank": 292,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7866,7 +7893,7 @@
     },
     {
       "id": "lddgo-random-group-generator",
-      "rank": 292,
+      "rank": 293,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7893,7 +7920,7 @@
     },
     {
       "id": "linkorama-zufallsgenerator-gruppen-bilden",
-      "rank": 293,
+      "rank": 294,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7920,7 +7947,7 @@
     },
     {
       "id": "microsoft-excel",
-      "rank": 294,
+      "rank": 295,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7947,7 +7974,7 @@
     },
     {
       "id": "onlinetool-me-random-team-generator",
-      "rank": 295,
+      "rank": 296,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -7974,7 +8001,7 @@
     },
     {
       "id": "pickerbot-team-generator",
-      "rank": 296,
+      "rank": 297,
       "features": {
         "Progressive group reveal": "yes",
         "Interactive assignment process": "no",
@@ -8001,7 +8028,7 @@
     },
     {
       "id": "quickwheelspin-team-picker",
-      "rank": 297,
+      "rank": 298,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8028,7 +8055,7 @@
     },
     {
       "id": "random-letter-generator-group-generator",
-      "rank": 298,
+      "rank": 299,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8055,7 +8082,7 @@
     },
     {
       "id": "randomgenerator-one-random-generator-group",
-      "rank": 299,
+      "rank": 300,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8082,7 +8109,7 @@
     },
     {
       "id": "randomgroup-online",
-      "rank": 300,
+      "rank": 301,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8109,7 +8136,7 @@
     },
     {
       "id": "randomgroup-org-random-group-generator",
-      "rank": 301,
+      "rank": 302,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8136,7 +8163,7 @@
     },
     {
       "id": "randomizerkits-random-group-generator",
-      "rank": 302,
+      "rank": 303,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8163,7 +8190,7 @@
     },
     {
       "id": "randompickerwheel-team-generator",
-      "rank": 303,
+      "rank": 304,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8190,7 +8217,7 @@
     },
     {
       "id": "rapidwebapp-random-team-generator",
-      "rank": 304,
+      "rank": 305,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8216,8 +8243,35 @@
       "confidence": "high"
     },
     {
+      "id": "roll-and-pick-team-picker",
+      "rank": 306,
+      "features": {
+        "Progressive group reveal": "no",
+        "Interactive assignment process": "no",
+        "Manual post-generation editing": "no"
+      },
+      "evidence": {
+        "Progressive group reveal": {
+          "basis": "live",
+          "url": "https://rollandpick.com/tools/team-picker/",
+          "note": "2026-12-25 live review: Split into teams and Reshuffle display all teams at once."
+        },
+        "Interactive assignment process": {
+          "basis": "live",
+          "url": "https://rollandpick.com/tools/team-picker/",
+          "note": "2026-12-25 live review: single-click Split into teams and Reshuffle generate the full assignment in one action."
+        },
+        "Manual post-generation editing": {
+          "basis": "live",
+          "url": "https://rollandpick.com/tools/team-picker/",
+          "note": "2026-12-25 live review: team headings are editable inline, which does not qualify as member editing, and no drag, move, or swap controls exist."
+        }
+      },
+      "confidence": "high"
+    },
+    {
       "id": "spinwheely-random-team-generator",
-      "rank": 305,
+      "rank": 307,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8244,7 +8298,7 @@
     },
     {
       "id": "teamshufflr",
-      "rank": 306,
+      "rank": 308,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8271,7 +8325,7 @@
     },
     {
       "id": "trumpexcel-random-team-generator",
-      "rank": 307,
+      "rank": 309,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8298,7 +8352,7 @@
     },
     {
       "id": "wanglitou-list-randomizer-with-teams",
-      "rank": 308,
+      "rank": 310,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8325,7 +8379,7 @@
     },
     {
       "id": "wheelpick-team-generator",
-      "rank": 309,
+      "rank": 311,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8352,7 +8406,7 @@
     },
     {
       "id": "zoom-breakout-room-assignment",
-      "rank": 310,
+      "rank": 312,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "yes",
@@ -8379,7 +8433,7 @@
     },
     {
       "id": "a-lot-of-tools-team-generator",
-      "rank": 311,
+      "rank": 313,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8406,7 +8460,7 @@
     },
     {
       "id": "aionetools-random-team-generator",
-      "rank": 312,
+      "rank": 314,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8433,7 +8487,7 @@
     },
     {
       "id": "bcalculator-random-team-generator",
-      "rank": 313,
+      "rank": 315,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8460,7 +8514,7 @@
     },
     {
       "id": "calctools-online-random-team-generator",
-      "rank": 314,
+      "rank": 316,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8487,7 +8541,7 @@
     },
     {
       "id": "calculationclub-random-team-generator",
-      "rank": 315,
+      "rank": 317,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8514,7 +8568,7 @@
     },
     {
       "id": "cojoro-team-generator",
-      "rank": 316,
+      "rank": 318,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8541,7 +8595,7 @@
     },
     {
       "id": "dicegamehub-list-randomizer-team-generator",
-      "rank": 317,
+      "rank": 319,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8568,7 +8622,7 @@
     },
     {
       "id": "easyedutools-group-maker",
-      "rank": 318,
+      "rank": 320,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8595,7 +8649,7 @@
     },
     {
       "id": "games-by-marco-team-generator",
-      "rank": 319,
+      "rank": 321,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8622,7 +8676,7 @@
     },
     {
       "id": "generate-random-org-random-team-generator",
-      "rank": 320,
+      "rank": 322,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8649,7 +8703,7 @@
     },
     {
       "id": "generatorhub-random-team-generator",
-      "rank": 321,
+      "rank": 323,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8676,7 +8730,7 @@
     },
     {
       "id": "generatorsuite-random-team-generator",
-      "rank": 322,
+      "rank": 324,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8703,7 +8757,7 @@
     },
     {
       "id": "getrandomtools-random-grouping",
-      "rank": 323,
+      "rank": 325,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8730,7 +8784,7 @@
     },
     {
       "id": "google-sheets",
-      "rank": 324,
+      "rank": 326,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8757,7 +8811,7 @@
     },
     {
       "id": "goonlinetools-random-group-generator",
-      "rank": 325,
+      "rank": 327,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8784,7 +8838,7 @@
     },
     {
       "id": "groupify",
-      "rank": 326,
+      "rank": 328,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8811,7 +8865,7 @@
     },
     {
       "id": "gynzy-group-maker",
-      "rank": 327,
+      "rank": 329,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8838,7 +8892,7 @@
     },
     {
       "id": "inkpx-random-group-generator",
-      "rank": 328,
+      "rank": 330,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8865,7 +8919,7 @@
     },
     {
       "id": "iwoithe-random-group-generator",
-      "rank": 329,
+      "rank": 331,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8892,7 +8946,7 @@
     },
     {
       "id": "james-baum-team-generator",
-      "rank": 330,
+      "rank": 332,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8919,7 +8973,7 @@
     },
     {
       "id": "kody-tools-random-team-generator",
-      "rank": 331,
+      "rank": 333,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8946,7 +9000,7 @@
     },
     {
       "id": "kordu-team-randomizer",
-      "rank": 332,
+      "rank": 334,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -8973,7 +9027,7 @@
     },
     {
       "id": "lettre-al-atoire-g-n-rateur-d-quipes",
-      "rank": 333,
+      "rank": 335,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9000,7 +9054,7 @@
     },
     {
       "id": "online-calculator-org-random-team-generator",
-      "rank": 334,
+      "rank": 336,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9027,7 +9081,7 @@
     },
     {
       "id": "onltools-random-group-generator",
-      "rank": 335,
+      "rank": 337,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9054,7 +9108,7 @@
     },
     {
       "id": "paji-lots-team-grouping",
-      "rank": 336,
+      "rank": 338,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9081,7 +9135,7 @@
     },
     {
       "id": "pradoy-random-team-generator",
-      "rank": 337,
+      "rank": 339,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9108,7 +9162,7 @@
     },
     {
       "id": "random-group-generator-chrome-extension",
-      "rank": 338,
+      "rank": 340,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9135,7 +9189,7 @@
     },
     {
       "id": "random-question-maker-random-team-generator",
-      "rank": 339,
+      "rank": 341,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9162,7 +9216,7 @@
     },
     {
       "id": "random-team-generator-android-app",
-      "rank": 340,
+      "rank": 342,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9189,7 +9243,7 @@
     },
     {
       "id": "randomdo-random-group-generator",
-      "rank": 341,
+      "rank": 343,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9216,7 +9270,7 @@
     },
     {
       "id": "randomgenerator-org-random-team-generator",
-      "rank": 342,
+      "rank": 344,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9243,7 +9297,7 @@
     },
     {
       "id": "randomlists-top-team-generator",
-      "rank": 343,
+      "rank": 345,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9270,7 +9324,7 @@
     },
     {
       "id": "randomlyfun-random-team-generator",
-      "rank": 344,
+      "rank": 346,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9297,7 +9351,7 @@
     },
     {
       "id": "spin-name-picker-team-generator",
-      "rank": 345,
+      "rank": 347,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9324,7 +9378,7 @@
     },
     {
       "id": "spinnee",
-      "rank": 346,
+      "rank": 348,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9351,7 +9405,7 @@
     },
     {
       "id": "spinpickonline-team-picker",
-      "rank": 347,
+      "rank": 349,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9378,7 +9432,7 @@
     },
     {
       "id": "spinthewheel-dev-team-picker-wheel",
-      "rank": 348,
+      "rank": 350,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "yes",
@@ -9405,7 +9459,7 @@
     },
     {
       "id": "teamx",
-      "rank": 349,
+      "rank": 351,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9432,7 +9486,7 @@
     },
     {
       "id": "the-decider-team-generator",
-      "rank": 350,
+      "rank": 352,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9459,7 +9513,7 @@
     },
     {
       "id": "thunderbit-random-team-generator",
-      "rank": 351,
+      "rank": 353,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9486,7 +9540,7 @@
     },
     {
       "id": "toolhane-tak-m-olu-turucu",
-      "rank": 352,
+      "rank": 354,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9513,7 +9567,7 @@
     },
     {
       "id": "toolsjam-group-generator",
-      "rank": 353,
+      "rank": 355,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9540,7 +9594,7 @@
     },
     {
       "id": "tpt-small-group-generator",
-      "rank": 354,
+      "rank": 356,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9567,7 +9621,7 @@
     },
     {
       "id": "ubikami-random-team-generator",
-      "rank": 355,
+      "rank": 357,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9594,7 +9648,7 @@
     },
     {
       "id": "ud5-random-team-generator",
-      "rank": 356,
+      "rank": 358,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9621,7 +9675,7 @@
     },
     {
       "id": "utilizor-random-team-generator",
-      "rank": 357,
+      "rank": 359,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9648,7 +9702,7 @@
     },
     {
       "id": "vertex42-random-group-generator-template",
-      "rank": 358,
+      "rank": 360,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9675,7 +9729,7 @@
     },
     {
       "id": "virtualescaperooms-random-group-generator",
-      "rank": 359,
+      "rank": 361,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9702,7 +9756,7 @@
     },
     {
       "id": "whatdo-team-splitter",
-      "rank": 360,
+      "rank": 362,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9729,7 +9783,7 @@
     },
     {
       "id": "yesnowheel-picker-random-team-generator",
-      "rank": 361,
+      "rank": 363,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9756,7 +9810,7 @@
     },
     {
       "id": "be-youthful-random-team-maker",
-      "rank": 362,
+      "rank": 364,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9783,7 +9837,7 @@
     },
     {
       "id": "classdojo-group-maker",
-      "rank": 363,
+      "rank": 365,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9810,7 +9864,7 @@
     },
     {
       "id": "codebeautify-random-team-generator",
-      "rank": 364,
+      "rank": 366,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9837,7 +9891,7 @@
     },
     {
       "id": "fun-group-names-random-team-generator",
-      "rank": 365,
+      "rank": 367,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9864,7 +9918,7 @@
     },
     {
       "id": "group-assigner",
-      "rank": 366,
+      "rank": 368,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9891,7 +9945,7 @@
     },
     {
       "id": "hypertoolbox-random-group-generator",
-      "rank": 367,
+      "rank": 369,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9918,7 +9972,7 @@
     },
     {
       "id": "madelife-team-splitter",
-      "rank": 368,
+      "rank": 370,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9945,7 +9999,7 @@
     },
     {
       "id": "nancy-s-hearth-random-team-generator",
-      "rank": 369,
+      "rank": 371,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -9972,7 +10026,7 @@
     },
     {
       "id": "online-stopwatch-random-group-generator",
-      "rank": 370,
+      "rank": 372,
       "features": {
         "Progressive group reveal": "yes",
         "Interactive assignment process": "no",
@@ -9999,7 +10053,7 @@
     },
     {
       "id": "orgise-random-group-generator",
-      "rank": 371,
+      "rank": 373,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10026,7 +10080,7 @@
     },
     {
       "id": "randomtools-app-random-team-generator",
-      "rank": 372,
+      "rank": 374,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10053,7 +10107,7 @@
     },
     {
       "id": "spin-numbers-make-random-teams",
-      "rank": 373,
+      "rank": 375,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10080,7 +10134,7 @@
     },
     {
       "id": "spindrop-groepjesmaker",
-      "rank": 374,
+      "rank": 376,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10107,7 +10161,7 @@
     },
     {
       "id": "suijidaquan-random-grouping-generator",
-      "rank": 375,
+      "rank": 377,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10134,7 +10188,7 @@
     },
     {
       "id": "super-teacher-tools-classroom-seating-groups",
-      "rank": 376,
+      "rank": 378,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10161,7 +10215,7 @@
     },
     {
       "id": "teacher-commons-group-maker",
-      "rank": 377,
+      "rank": 379,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10188,7 +10242,7 @@
     },
     {
       "id": "transum-random-student-generator",
-      "rank": 378,
+      "rank": 380,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10215,7 +10269,7 @@
     },
     {
       "id": "ud5-team-randomizer",
-      "rank": 379,
+      "rank": 381,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10242,7 +10296,7 @@
     },
     {
       "id": "utilitykit-random-team-generator",
-      "rank": 380,
+      "rank": 382,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10269,7 +10323,7 @@
     },
     {
       "id": "vibox-random-team-generator",
-      "rank": 381,
+      "rank": 383,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10296,7 +10350,7 @@
     },
     {
       "id": "visualtimer-random-group-generator",
-      "rank": 382,
+      "rank": 384,
       "features": {
         "Progressive group reveal": "yes",
         "Interactive assignment process": "no",
@@ -10323,7 +10377,7 @@
     },
     {
       "id": "waytolearnx-random-team-generator",
-      "rank": 383,
+      "rank": 385,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10350,7 +10404,7 @@
     },
     {
       "id": "webby-student-group-generator",
-      "rank": 384,
+      "rank": 386,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10377,7 +10431,7 @@
     },
     {
       "id": "webcatalog-random-group-generator-app",
-      "rank": 385,
+      "rank": 387,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10404,7 +10458,7 @@
     },
     {
       "id": "wheelofnamespicker-team-generator",
-      "rank": 386,
+      "rank": 388,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10431,7 +10485,7 @@
     },
     {
       "id": "wordmint-random-group-generator",
-      "rank": 387,
+      "rank": 389,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10458,7 +10512,7 @@
     },
     {
       "id": "ahsan-kamal-group-formation-tool",
-      "rank": 388,
+      "rank": 390,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10485,7 +10539,7 @@
     },
     {
       "id": "anytexteditor-random-team-generator",
-      "rank": 389,
+      "rank": 391,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10512,7 +10566,7 @@
     },
     {
       "id": "calculatinghub-random-team-generator",
-      "rank": 390,
+      "rank": 392,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10539,7 +10593,7 @@
     },
     {
       "id": "cbc-tools-random-groups",
-      "rank": 391,
+      "rank": 393,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10566,7 +10620,7 @@
     },
     {
       "id": "euan-riggans-team-builder",
-      "rank": 392,
+      "rank": 394,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10593,7 +10647,7 @@
     },
     {
       "id": "fotify-speed-dating-event-planner",
-      "rank": 393,
+      "rank": 395,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10620,7 +10674,7 @@
     },
     {
       "id": "games4esl-random-group-generator",
-      "rank": 394,
+      "rank": 396,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10647,7 +10701,7 @@
     },
     {
       "id": "juicy-tools-group-maker",
-      "rank": 395,
+      "rank": 397,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10674,7 +10728,7 @@
     },
     {
       "id": "litetools-team-picker-wheel",
-      "rank": 396,
+      "rank": 398,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10701,7 +10755,7 @@
     },
     {
       "id": "lommeregnere-random-team-generator",
-      "rank": 397,
+      "rank": 399,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10728,7 +10782,7 @@
     },
     {
       "id": "rakkotools-random-group-generator",
-      "rank": 398,
+      "rank": 400,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10755,7 +10809,7 @@
     },
     {
       "id": "random-number-lab-groups-generator",
-      "rank": 399,
+      "rank": 401,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10782,7 +10836,7 @@
     },
     {
       "id": "randomhub-random-group-generator",
-      "rank": 400,
+      "rank": 402,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10809,7 +10863,7 @@
     },
     {
       "id": "randomtools-io-team-generator",
-      "rank": 401,
+      "rank": 403,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10836,7 +10890,7 @@
     },
     {
       "id": "smartfreetools-team-generator",
-      "rank": 402,
+      "rank": 404,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10863,7 +10917,7 @@
     },
     {
       "id": "spinthewheel-io-team-draw-generator",
-      "rank": 403,
+      "rank": 405,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10890,7 +10944,7 @@
     },
     {
       "id": "teacher-toolset-random-group-maker",
-      "rank": 404,
+      "rank": 406,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10917,7 +10971,7 @@
     },
     {
       "id": "teachquill-classroom-group-generator",
-      "rank": 405,
+      "rank": 407,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10944,7 +10998,7 @@
     },
     {
       "id": "toolita-team-picker",
-      "rank": 406,
+      "rank": 408,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10971,7 +11025,7 @@
     },
     {
       "id": "versakit-group-generator",
-      "rank": 407,
+      "rank": 409,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -10998,7 +11052,7 @@
     },
     {
       "id": "wheel-of-decision-team-generator",
-      "rank": 408,
+      "rank": 410,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11025,7 +11079,7 @@
     },
     {
       "id": "agentcalc-random-team-generator",
-      "rank": 409,
+      "rank": 411,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11052,7 +11106,7 @@
     },
     {
       "id": "comment-picker-random-team-generator",
-      "rank": 410,
+      "rank": 412,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11079,7 +11133,7 @@
     },
     {
       "id": "graphpad-quickcalcs-random-assignment",
-      "rank": 411,
+      "rank": 413,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11106,7 +11160,7 @@
     },
     {
       "id": "iotools-random-team-generator",
-      "rank": 412,
+      "rank": 414,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11133,7 +11187,7 @@
     },
     {
       "id": "mainfacts-random-team-generator",
-      "rank": 413,
+      "rank": 415,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11160,7 +11214,7 @@
     },
     {
       "id": "namegenhub-name-group-generator",
-      "rank": 414,
+      "rank": 416,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11187,7 +11241,7 @@
     },
     {
       "id": "piliapp-random-team-generator",
-      "rank": 415,
+      "rank": 417,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11214,7 +11268,7 @@
     },
     {
       "id": "random-choice-generator-random-team-generator",
-      "rank": 416,
+      "rank": 418,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11241,7 +11295,7 @@
     },
     {
       "id": "random-team-generator-github-app",
-      "rank": 417,
+      "rank": 419,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11268,7 +11322,7 @@
     },
     {
       "id": "randomgenerator-com-au-random-group-generator",
-      "rank": 418,
+      "rank": 420,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11295,7 +11349,7 @@
     },
     {
       "id": "randomgroupgenerator-co",
-      "rank": 419,
+      "rank": 421,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11322,7 +11376,7 @@
     },
     {
       "id": "randomteamgenerator-discord-app",
-      "rank": 420,
+      "rank": 422,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11349,7 +11403,7 @@
     },
     {
       "id": "randotools-random-team-generator",
-      "rank": 421,
+      "rank": 423,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11376,7 +11430,7 @@
     },
     {
       "id": "randzy-team-generator",
-      "rank": 422,
+      "rank": 424,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11403,7 +11457,7 @@
     },
     {
       "id": "spinthenamepicker-team-generator",
-      "rank": 423,
+      "rank": 425,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11429,8 +11483,35 @@
       "confidence": "high"
     },
     {
+      "id": "spinthewheel-date-random-team-generator",
+      "rank": 426,
+      "features": {
+        "Progressive group reveal": "no",
+        "Interactive assignment process": "no",
+        "Manual post-generation editing": "no"
+      },
+      "evidence": {
+        "Progressive group reveal": {
+          "basis": "live",
+          "url": "https://spinthewheel.date/random-team-generator/",
+          "note": "2026-12-25 live review: Generate teams and Re-draw render all teams together at once."
+        },
+        "Interactive assignment process": {
+          "basis": "live",
+          "url": "https://spinthewheel.date/random-team-generator/",
+          "note": "2026-12-25 live review: single-click Generate teams and Re-draw produce the whole assignment in one step."
+        },
+        "Manual post-generation editing": {
+          "basis": "live",
+          "url": "https://spinthewheel.date/random-team-generator/",
+          "note": "2026-12-25 live review: rendered team lists are static with only a Re-draw button; no move or swap controls exist."
+        }
+      },
+      "confidence": "high"
+    },
+    {
       "id": "spinyourpick-team-splitter",
-      "rank": 424,
+      "rank": 427,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11457,7 +11538,7 @@
     },
     {
       "id": "the-word-finder-random-group-generator",
-      "rank": 425,
+      "rank": 428,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11484,7 +11565,7 @@
     },
     {
       "id": "togarci-groupgenerator",
-      "rank": 426,
+      "rank": 429,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11511,7 +11592,7 @@
     },
     {
       "id": "utekar-random-team-generator",
-      "rank": 427,
+      "rank": 430,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11538,7 +11619,7 @@
     },
     {
       "id": "virtual-science-teachers-random-group-generator",
-      "rank": 428,
+      "rank": 431,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11565,7 +11646,7 @@
     },
     {
       "id": "a-school-random-pair-generator",
-      "rank": 429,
+      "rank": 432,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11592,7 +11673,7 @@
     },
     {
       "id": "addressgenerator-random-team-generator",
-      "rank": 430,
+      "rank": 433,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11619,7 +11700,7 @@
     },
     {
       "id": "chooserandom-groups",
-      "rank": 431,
+      "rank": 434,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11646,7 +11727,7 @@
     },
     {
       "id": "classtools24-random-group-generator",
-      "rank": 432,
+      "rank": 435,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11673,7 +11754,7 @@
     },
     {
       "id": "gigacalculator-random-team-generator",
-      "rank": 433,
+      "rank": 436,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11700,7 +11781,7 @@
     },
     {
       "id": "groupgen",
-      "rank": 434,
+      "rank": 437,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11727,7 +11808,7 @@
     },
     {
       "id": "matthew-bickell-random-group-generator",
-      "rank": 435,
+      "rank": 438,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11754,7 +11835,7 @@
     },
     {
       "id": "picker-online-wheel-team-picker",
-      "rank": 436,
+      "rank": 439,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11781,7 +11862,7 @@
     },
     {
       "id": "random-generator-tools-random-group-generator",
-      "rank": 437,
+      "rank": 440,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11808,7 +11889,7 @@
     },
     {
       "id": "saiful-islam-groupmaker",
-      "rank": 438,
+      "rank": 441,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11835,7 +11916,7 @@
     },
     {
       "id": "saroj-meher-random-group-generator",
-      "rank": 439,
+      "rank": 442,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11862,7 +11943,7 @@
     },
     {
       "id": "semantic-pen-random-team-generator",
-      "rank": 440,
+      "rank": 443,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11889,7 +11970,7 @@
     },
     {
       "id": "ta-easy-random-group",
-      "rank": 441,
+      "rank": 444,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11916,7 +11997,7 @@
     },
     {
       "id": "toolprime-random-team-generator",
-      "rank": 442,
+      "rank": 445,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11943,7 +12024,7 @@
     },
     {
       "id": "university-of-edinburgh-group-allocator",
-      "rank": 443,
+      "rank": 446,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -11970,7 +12051,7 @@
     },
     {
       "id": "wheelzify-random-team-generator-wheel",
-      "rank": 444,
+      "rank": 447,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "partial",
@@ -11997,7 +12078,7 @@
     },
     {
       "id": "aslin-joel-team-randomizer",
-      "rank": 445,
+      "rank": 448,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12024,7 +12105,7 @@
     },
     {
       "id": "commontools-random-team-generator",
-      "rank": 446,
+      "rank": 449,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12051,7 +12132,7 @@
     },
     {
       "id": "effie-random-group-generator",
-      "rank": 447,
+      "rank": 450,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12078,7 +12159,7 @@
     },
     {
       "id": "flippity-random-name-picker",
-      "rank": 448,
+      "rank": 451,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12105,7 +12186,7 @@
     },
     {
       "id": "generatormix-random-team-generator",
-      "rank": 449,
+      "rank": 452,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12132,7 +12213,7 @@
     },
     {
       "id": "group-m4ker",
-      "rank": 450,
+      "rank": 453,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12159,7 +12240,7 @@
     },
     {
       "id": "icebreaker-games-random-group-generator",
-      "rank": 451,
+      "rank": 454,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12186,7 +12267,7 @@
     },
     {
       "id": "openeducat-ai-group-generator",
-      "rank": 452,
+      "rank": 455,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12213,7 +12294,7 @@
     },
     {
       "id": "random-name-picker-team-generator",
-      "rank": 453,
+      "rank": 456,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12240,7 +12321,7 @@
     },
     {
       "id": "randthings-random-team-generator",
-      "rank": 454,
+      "rank": 457,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12267,7 +12348,7 @@
     },
     {
       "id": "research-randomizer",
-      "rank": 455,
+      "rank": 458,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12294,7 +12375,7 @@
     },
     {
       "id": "soulatools-random-picker-team-picker",
-      "rank": 456,
+      "rank": 459,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12321,7 +12402,7 @@
     },
     {
       "id": "spinwheelnames-random-team-generator",
-      "rank": 457,
+      "rank": 460,
       "features": {
         "Progressive group reveal": "yes",
         "Interactive assignment process": "yes",
@@ -12348,7 +12429,7 @@
     },
     {
       "id": "warren-institute-random-groups-generator",
-      "rank": 458,
+      "rank": 461,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12375,7 +12456,7 @@
     },
     {
       "id": "alien-fusion-generator-random-group-generator",
-      "rank": 459,
+      "rank": 462,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12402,7 +12483,7 @@
     },
     {
       "id": "applorium-random-group-generator",
-      "rank": 460,
+      "rank": 463,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12429,7 +12510,7 @@
     },
     {
       "id": "flexos-random-group-generator",
-      "rank": 461,
+      "rank": 464,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12456,7 +12537,7 @@
     },
     {
       "id": "groupgenerator-top",
-      "rank": 462,
+      "rank": 465,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12483,7 +12564,7 @@
     },
     {
       "id": "homeschool-of-1-random-team-generator",
-      "rank": 463,
+      "rank": 466,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12510,7 +12591,7 @@
     },
     {
       "id": "miniwebtool-random-group-generator",
-      "rank": 464,
+      "rank": 467,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12537,7 +12618,7 @@
     },
     {
       "id": "online-stopwatch-random-magic-hat-group-generator",
-      "rank": 465,
+      "rank": 468,
       "features": {
         "Progressive group reveal": "yes",
         "Interactive assignment process": "no",
@@ -12564,7 +12645,7 @@
     },
     {
       "id": "peliah-randomgenerator",
-      "rank": 466,
+      "rank": 469,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12591,7 +12672,7 @@
     },
     {
       "id": "pickja-random-group-generator",
-      "rank": 467,
+      "rank": 470,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12618,7 +12699,7 @@
     },
     {
       "id": "quizbreaker-team-generator",
-      "rank": 468,
+      "rank": 471,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12645,7 +12726,7 @@
     },
     {
       "id": "random-group-generator-chrome-extension-2",
-      "rank": 469,
+      "rank": 472,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12672,7 +12753,7 @@
     },
     {
       "id": "random-group-generator-firefox-add-on",
-      "rank": 470,
+      "rank": 473,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12699,7 +12780,7 @@
     },
     {
       "id": "randomgenerate-io-random-team-generator",
-      "rank": 471,
+      "rank": 474,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12726,7 +12807,7 @@
     },
     {
       "id": "randomlists-random-team-generator",
-      "rank": 472,
+      "rank": 475,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12753,7 +12834,7 @@
     },
     {
       "id": "randomready-random-group-generator",
-      "rank": 473,
+      "rank": 476,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12780,7 +12861,7 @@
     },
     {
       "id": "spin-the-crocodile-team-picker",
-      "rank": 474,
+      "rank": 477,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "partial",
@@ -12807,7 +12888,7 @@
     },
     {
       "id": "ultimatesolver-random-groups",
-      "rank": 475,
+      "rank": 478,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12834,7 +12915,7 @@
     },
     {
       "id": "group-randomizer-vercel-app",
-      "rank": 476,
+      "rank": 479,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12861,7 +12942,7 @@
     },
     {
       "id": "heyspinner",
-      "rank": 477,
+      "rank": 480,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "partial",
@@ -12888,7 +12969,7 @@
     },
     {
       "id": "ileren-groepenmaker",
-      "rank": 478,
+      "rank": 481,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12915,7 +12996,7 @@
     },
     {
       "id": "imagecompresser-random-team-generator",
-      "rank": 479,
+      "rank": 482,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12942,7 +13023,7 @@
     },
     {
       "id": "mega-seating-plan-free-random-group-maker",
-      "rank": 480,
+      "rank": 483,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12969,7 +13050,7 @@
     },
     {
       "id": "microapp-team-generator",
-      "rank": 481,
+      "rank": 484,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -12996,7 +13077,7 @@
     },
     {
       "id": "my2lbox-random-group-generator",
-      "rank": 482,
+      "rank": 485,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13023,7 +13104,7 @@
     },
     {
       "id": "random-teams-generator-android-app",
-      "rank": 483,
+      "rank": 486,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13050,7 +13131,7 @@
     },
     {
       "id": "randomteams-net",
-      "rank": 484,
+      "rank": 487,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13077,7 +13158,7 @@
     },
     {
       "id": "repixify-random-team-generator",
-      "rank": 485,
+      "rank": 488,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13104,7 +13185,7 @@
     },
     {
       "id": "1minusbeta-name-group-generator",
-      "rank": 486,
+      "rank": 489,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13131,7 +13212,7 @@
     },
     {
       "id": "bestrandoms-random-team-generator",
-      "rank": 487,
+      "rank": 490,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13158,7 +13239,7 @@
     },
     {
       "id": "breno-design-group-generator",
-      "rank": 488,
+      "rank": 491,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13185,7 +13266,7 @@
     },
     {
       "id": "calculate-co-nz-random-team-generator",
-      "rank": 489,
+      "rank": 492,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13212,7 +13293,7 @@
     },
     {
       "id": "gospinwheel-random-group-generator",
-      "rank": 490,
+      "rank": 493,
       "features": {
         "Progressive group reveal": "yes",
         "Interactive assignment process": "yes",
@@ -13239,7 +13320,7 @@
     },
     {
       "id": "pincalculator-random-group-generator",
-      "rank": 491,
+      "rank": 494,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13266,7 +13347,7 @@
     },
     {
       "id": "randomcount-team-generator",
-      "rank": 492,
+      "rank": 495,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13293,7 +13374,7 @@
     },
     {
       "id": "terrific-tools-random-group-generator",
-      "rank": 493,
+      "rank": 496,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13320,7 +13401,7 @@
     },
     {
       "id": "madeintext-random-group-generator",
-      "rank": 494,
+      "rank": 497,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13347,7 +13428,7 @@
     },
     {
       "id": "puretables-random-group-generator",
-      "rank": 495,
+      "rank": 498,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13374,7 +13455,7 @@
     },
     {
       "id": "sheffield-hallam-tel-e-vision-group-maker",
-      "rank": 496,
+      "rank": 499,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13401,7 +13482,7 @@
     },
     {
       "id": "web0-random-team-generator",
-      "rank": 497,
+      "rank": 500,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13428,7 +13509,7 @@
     },
     {
       "id": "classtools-random-group-generator",
-      "rank": 498,
+      "rank": 501,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13455,7 +13536,7 @@
     },
     {
       "id": "musely-team-builder-generator",
-      "rank": 499,
+      "rank": 502,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13482,7 +13563,7 @@
     },
     {
       "id": "schule-dietmannsried-gruppen-generator",
-      "rank": 500,
+      "rank": 503,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13509,7 +13590,7 @@
     },
     {
       "id": "wheel-decide-random-team-generator",
-      "rank": 501,
+      "rank": 504,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "partial",
@@ -13536,7 +13617,7 @@
     },
     {
       "id": "wheel-of-names",
-      "rank": 502,
+      "rank": 505,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "partial",
@@ -13563,7 +13644,7 @@
     },
     {
       "id": "ahaslides-random-team-generator",
-      "rank": 503,
+      "rank": 506,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13590,7 +13671,7 @@
     },
     {
       "id": "basedlabs-random-team-generator-with-conditions",
-      "rank": 504,
+      "rank": 507,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13617,7 +13698,7 @@
     },
     {
       "id": "freetexttools-random-team-generator",
-      "rank": 505,
+      "rank": 508,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13644,7 +13725,7 @@
     },
     {
       "id": "basedlabs-random-group-generator",
-      "rank": 506,
+      "rank": 509,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13671,7 +13752,7 @@
     },
     {
       "id": "wordwall-random-team-generator-resource",
-      "rank": 507,
+      "rank": 510,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "partial",
@@ -13698,7 +13779,7 @@
     },
     {
       "id": "decisionmakertool-team-picker",
-      "rank": 508,
+      "rank": 511,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13725,7 +13806,7 @@
     },
     {
       "id": "teach-starter-random-name-picker",
-      "rank": 509,
+      "rank": 512,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "partial",
@@ -13752,7 +13833,7 @@
     },
     {
       "id": "remagineai-random-group-generator",
-      "rank": 510,
+      "rank": 513,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",
@@ -13779,7 +13860,7 @@
     },
     {
       "id": "huqiu-random-group-generator",
-      "rank": 511,
+      "rank": 514,
       "features": {
         "Progressive group reveal": "no",
         "Interactive assignment process": "no",

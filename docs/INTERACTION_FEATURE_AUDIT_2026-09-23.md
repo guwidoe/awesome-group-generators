@@ -6,11 +6,11 @@ This pass reviews every ranked tool for three ways people use a grouping result:
 
 | Feature | Yes | Partial | No |
 |---|---:|---:|---:|
-| Progressive group reveal | 13 | 0 | 498 |
-| Interactive assignment process | 8 | 7 | 496 |
-| Manual post-generation editing | 30 | 2 | 479 |
+| Progressive group reveal | 13 | 0 | 501 |
+| Interactive assignment process | 9 | 7 | 498 |
+| Manual post-generation editing | 30 | 2 | 482 |
 
-The initial 2026-09-23 review covered 503 tools. With additions and retests through 2026-12-03, the evidence covers 511 tools and 1,533 field decisions. Evidence confidence is high for 434 tools, medium for 21, and low for 56. Low-confidence entries generally have gated, blocked, or unavailable workflows; their `no` values mean support was not visible in the reviewed material. The evidence file retains this confidence per tool.
+The initial 2026-09-23 review covered 503 tools. With additions and retests through 2026-12-25, the evidence covers 514 tools and 1,542 field decisions. Evidence confidence is high for 437 tools, medium for 21, and low for 56. Low-confidence entries generally have gated, blocked, or unavailable workflows; their `no` values mean support was not visible in the reviewed material. The evidence file retains this confidence per tool.
 
 ## What the fields mean
 
@@ -41,5 +41,7 @@ On 2026-12-02, Balanced Group Maker was added with all three interaction fields 
 The December 2 Uniform Group Creator retest verified group-by-group reveal and a live draft pick in its accountless demos. Both feature values changed to `yes`. Manual editing was verified in October, and the current visualizer still exposes drag-and-drop and swap controls with a constraint lock. [Updated review](./UNIFORM_GROUP_CREATOR_REVIEW_2026-12-02.md)
 
 The December 3 Balanced Group Maker retest verified that an organizer can move a member between generated groups, review rule and size warnings, and export or undo the changes. Manual post-generation editing changed to `yes`. Each round still opens with its complete assignment. [Updated review](./BALANCED_GROUP_MAKER_REVIEW_2026-12-03.md)
+
+**2026-12-25 additions:** MySpinWheel Random Team Generator, Roll and Pick Team Picker, and SpinTheWheel.date Random Team Generator were live-reviewed and added from issues #10–#12. MySpinWheel's **Spin for teams** mode visibly spins the wheel repeatedly to assign participants alternately into teams, earning `yes` for interactive assignment process, while its one-step generator displays all teams together and offers no member move/swap controls. Roll and Pick (editable team headings only) and SpinTheWheel.date display complete assignments in one action and have `no` for all three interaction fields. [Issue reviews](./ISSUE_REVIEWS_2026-12-25.md)
 
 The 2026-09-23 audit recorded feature support without recalculating existing tools' ratings. Subsequent additions have separate full reviews and ratings. Animation and presentation can make the grouping experience more useful, while assignment quality continues to describe the groups produced.

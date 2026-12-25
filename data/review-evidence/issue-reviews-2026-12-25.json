@@ -1,0 +1,851 @@
+{
+  "date": "2026-12-25",
+  "reviews": [
+    {
+      "id": "myspinwheel-random-team-generator",
+      "issue": "https://github.com/guwidoe/awesome-group-generators/issues/12",
+      "url": "https://myspinwheel.io/random-team-generator",
+      "overallRating": 3.1,
+      "ratings": {
+        "easeOfUse": 3.9,
+        "design": 3.7,
+        "features": 2.8,
+        "outputs": 3.8,
+        "privacy": 2.1,
+        "accountFriction": 5.0,
+        "resultQuality": 2.2
+      },
+      "method": "Opened the free public page in Chromium via Playwright, opened the Teams modal from #entriesTeamsBtn, ran synthetic rosters across team-count, attendance, maximum-size, duplicate-name, shuffle/undo, export, and Spin-for-teams workflows, inspected served JS and network requests, and checked the privacy and fairness pages.",
+      "groupingCases": [
+        {
+          "name": "seven-into-three",
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia"
+          ],
+          "mode": "Number of teams",
+          "value": 3,
+          "absent": [],
+          "groups": [
+            {
+              "team": "Red team",
+              "members": [
+                "Gia",
+                "Eli",
+                "Di"
+              ]
+            },
+            {
+              "team": "Blue team",
+              "members": [
+                "Bo",
+                "Cy"
+              ]
+            },
+            {
+              "team": "Green team",
+              "members": [
+                "Flo",
+                "Ada"
+              ]
+            }
+          ],
+          "groupSizes": [
+            3,
+            2,
+            2
+          ],
+          "allPresentAssignedOnce": true
+        },
+        {
+          "name": "shuffle-again-and-undo",
+          "afterShuffleAgain": [
+            {
+              "team": "Red team",
+              "members": [
+                "Cy",
+                "Eli",
+                "Flo"
+              ]
+            },
+            {
+              "team": "Blue team",
+              "members": [
+                "Bo",
+                "Gia"
+              ]
+            },
+            {
+              "team": "Green team",
+              "members": [
+                "Ada",
+                "Di"
+              ]
+            }
+          ],
+          "afterUndoLastShuffle": [
+            {
+              "team": "Red team",
+              "members": [
+                "Gia",
+                "Eli",
+                "Di"
+              ]
+            },
+            {
+              "team": "Blue team",
+              "members": [
+                "Bo",
+                "Cy"
+              ]
+            },
+            {
+              "team": "Green team",
+              "members": [
+                "Flo",
+                "Ada"
+              ]
+            }
+          ],
+          "undoRestoredPreviousSplit": true
+        },
+        {
+          "name": "attendance-one-absent-three-teams",
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia"
+          ],
+          "mode": "Number of teams",
+          "value": 3,
+          "absent": [
+            "Gia"
+          ],
+          "groups": [
+            {
+              "team": "Red team",
+              "members": [
+                "Eli",
+                "Di"
+              ]
+            },
+            {
+              "team": "Blue team",
+              "members": [
+                "Bo",
+                "Ada"
+              ]
+            },
+            {
+              "team": "Green team",
+              "members": [
+                "Flo",
+                "Cy"
+              ]
+            }
+          ],
+          "groupSizes": [
+            2,
+            2,
+            2
+          ],
+          "reportedAbsentSection": [
+            "Gia"
+          ],
+          "absentExcluded": true
+        },
+        {
+          "name": "max-people-per-team-two",
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia"
+          ],
+          "mode": "Maximum people per team",
+          "value": 2,
+          "absent": [],
+          "groups": [
+            {
+              "team": "Red team",
+              "members": [
+                "Cy",
+                "Gia"
+              ]
+            },
+            {
+              "team": "Blue team",
+              "members": [
+                "Bo",
+                "Ada"
+              ]
+            },
+            {
+              "team": "Green team",
+              "members": [
+                "Di",
+                "Eli"
+              ]
+            },
+            {
+              "team": "Yellow team",
+              "members": [
+                "Flo"
+              ]
+            }
+          ],
+          "groupSizes": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "allPresentAssignedOnce": true
+        },
+        {
+          "name": "duplicate-names-distinguished",
+          "people": [
+            "Ada",
+            "Ada",
+            "Bo",
+            "Cy"
+          ],
+          "mode": "Number of teams",
+          "value": 2,
+          "groups": [
+            {
+              "team": "Red team",
+              "members": [
+                "Cy",
+                "Ada (#1)"
+              ]
+            },
+            {
+              "team": "Blue team",
+              "members": [
+                "Bo",
+                "Ada (#2)"
+              ]
+            }
+          ],
+          "groupSizes": [
+            2,
+            2
+          ],
+          "duplicatesPreservedWithRosterNumbers": true
+        }
+      ],
+      "spinForTeamsCase": {
+        "people": [
+          "Ada",
+          "Bo",
+          "Cy",
+          "Di"
+        ],
+        "requestedTeams": 2,
+        "requiresWheelEntrySync": true,
+        "picks": [
+          {
+            "pick": 1,
+            "person": "Cy",
+            "assignedTeam": "Red team"
+          },
+          {
+            "pick": 2,
+            "person": "Bo",
+            "assignedTeam": "Blue team"
+          },
+          {
+            "pick": 3,
+            "person": "Di",
+            "assignedTeam": "Red team"
+          },
+          {
+            "pick": 4,
+            "person": "Ada",
+            "assignedTeam": "Blue team"
+          }
+        ],
+        "finalTeams": [
+          {
+            "team": "Red team",
+            "members": [
+              "Cy",
+              "Di"
+            ]
+          },
+          {
+            "team": "Blue team",
+            "members": [
+              "Bo",
+              "Ada"
+            ]
+          }
+        ],
+        "postRoundControlsObserved": [
+          "Show teams",
+          "Undo last change",
+          "Attendance",
+          "Restart round",
+          "End round"
+        ]
+      },
+      "exports": {
+        "copyTeams": {
+          "verified": true,
+          "sample": "Red team\nGia (#7)\nEli (#5)\nDi (#4)\n\nBlue team\nBo (#2)\nCy (#3)\n\nGreen team\nFlo (#6)\nAda (#1)"
+        },
+        "downloadCsv": {
+          "verified": true,
+          "filename": "choicespin-teams.csv",
+          "utf8Bom": true,
+          "headers": [
+            "Team",
+            "Participant",
+            "Participant ID"
+          ],
+          "rowCount": 7
+        },
+        "printTeams": {
+          "verified": true,
+          "invokedWindowPrint": true
+        }
+      },
+      "randomnessInspection": {
+        "bundle": "https://myspinwheel.io/dist/bundle-defer.c43071b7c4.min.js",
+        "usesCryptoGetRandomValues": true
+      },
+      "networkAndPrivacy": {
+        "canaryName": "ZebedeeQux99",
+        "canaryObservedInRequests": false,
+        "observedHosts": [
+          "ep1.adtrafficquality.google",
+          "ep2.adtrafficquality.google",
+          "fonts.googleapis.com",
+          "fonts.gstatic.com",
+          "fundingchoicesmessages.google.com",
+          "myspinwheel.io",
+          "pagead2.googlesyndication.com"
+        ],
+        "observedCookiesOnLoad": [
+          "FCCDCF"
+        ],
+        "consentDialogPartnerCount": 211,
+        "privacyPolicyUrl": "https://myspinwheel.io/privacy",
+        "policyLastUpdated": "2026-12-12",
+        "policyNotes": "Discloses browser-local default processing, Google AdSense, Vercel Web Analytics, and Google Analytics (opt-in in EEA/UK/Switzerland; active until refused elsewhere)."
+      },
+      "interactionFields": {
+        "Progressive group reveal": "no",
+        "Interactive assignment process": "yes",
+        "Manual post-generation editing": "no"
+      },
+      "limits": [
+        "The Pair two lists tab inside the Teams dialog and the separate Rounds ('Call everyone once') wheel mode were inspected visually, not benchmarked for pair-matching output.",
+        "Only the local Teams and Spin-for-teams workflows were tested; optional hosted wheel Share links, Gallery publishing, and Spin With Friends rooms were outside scope."
+      ],
+      "rank": 220
+    },
+    {
+      "id": "roll-and-pick-team-picker",
+      "issue": "https://github.com/guwidoe/awesome-group-generators/issues/10",
+      "url": "https://rollandpick.com/tools/team-picker/",
+      "overallRating": 2.9,
+      "ratings": {
+        "easeOfUse": 4.4,
+        "design": 4.0,
+        "features": 1.8,
+        "outputs": 1.0,
+        "privacy": 4.4,
+        "accountFriction": 5.0,
+        "resultQuality": 2.1
+      },
+      "method": "Opened the free public page in Chromium via Playwright in two separate browser contexts (Essential only vs Accept all cookies), ran synthetic rosters across 2, 3, and 6 teams, tested reshuffle, inline team renaming, blank/duplicate handling, under-populated validation, dark mode toggle, served JavaScript, and the privacy policy.",
+      "groupingCases": [
+        {
+          "name": "eleven-into-two",
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia",
+            "Hal",
+            "Ira",
+            "Jo",
+            "ZebedeeQux99"
+          ],
+          "requestedTeams": 2,
+          "groups": [
+            {
+              "team": "Team A",
+              "members": [
+                "Gia",
+                "Jo",
+                "Ada",
+                "ZebedeeQux99",
+                "Cy",
+                "Eli"
+              ]
+            },
+            {
+              "team": "Team B",
+              "members": [
+                "Hal",
+                "Flo",
+                "Di",
+                "Ira",
+                "Bo"
+              ]
+            }
+          ],
+          "groupSizes": [
+            6,
+            5
+          ],
+          "allAssignedOnce": true
+        },
+        {
+          "name": "rename-and-reshuffle",
+          "renamedTeam1To": "Alpha Squad",
+          "groups": [
+            {
+              "team": "Alpha Squad",
+              "members": [
+                "Ira",
+                "Ada",
+                "ZebedeeQux99",
+                "Gia",
+                "Flo",
+                "Jo"
+              ]
+            },
+            {
+              "team": "Team B",
+              "members": [
+                "Di",
+                "Bo",
+                "Eli",
+                "Cy",
+                "Hal"
+              ]
+            }
+          ],
+          "groupSizes": [
+            6,
+            5
+          ],
+          "customHeadingPersisted": true
+        },
+        {
+          "name": "seven-into-three",
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia"
+          ],
+          "requestedTeams": 3,
+          "groups": [
+            {
+              "team": "Alpha Squad",
+              "members": [
+                "Di",
+                "Eli",
+                "Gia"
+              ]
+            },
+            {
+              "team": "Team B",
+              "members": [
+                "Flo",
+                "Ada"
+              ]
+            },
+            {
+              "team": "Team C",
+              "members": [
+                "Bo",
+                "Cy"
+              ]
+            }
+          ],
+          "groupSizes": [
+            3,
+            2,
+            2
+          ],
+          "allAssignedOnce": true
+        },
+        {
+          "name": "duplicates-and-blank-lines",
+          "rawInput": "Ada\n\nAda\nBo\nCy\n   ",
+          "requestedTeams": 2,
+          "groups": [
+            {
+              "team": "Alpha Squad",
+              "members": [
+                "Ada",
+                "Cy"
+              ]
+            },
+            {
+              "team": "Team B",
+              "members": [
+                "Ada",
+                "Bo"
+              ]
+            }
+          ],
+          "groupSizes": [
+            2,
+            2
+          ],
+          "blankLinesTrimmed": true,
+          "duplicatesPreserved": true
+        },
+        {
+          "name": "fewer-names-than-teams",
+          "people": [
+            "Ada",
+            "Bo"
+          ],
+          "requestedTeams": 6,
+          "observedBehavior": "Browser alert 'You need at least 6 names to split into 6 teams.' and prior output preserved."
+        }
+      ],
+      "uiControlsObserved": {
+        "teamCountOptions": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "arbitraryTeamCountAboveSix": false,
+        "groupSizeMode": false,
+        "editableTeamHeadings": true,
+        "darkModeToggle": true,
+        "exportControls": [],
+        "persistsRosterAcrossReload": false
+      },
+      "randomnessInspection": {
+        "scripts": [
+          "https://rollandpick.com/assets/team-picker.astro_astro_type_script_index_0_lang.ByDzogRJ.js",
+          "https://rollandpick.com/assets/analytics.Z6P8N4HH.js"
+        ],
+        "algorithm": "Unbiased rejection-sampling Fisher-Yates shuffle using crypto.getRandomValues (Math.random fallback), dealt round-robin (i[t % d].push(e))."
+      },
+      "networkAndPrivacy": {
+        "canaryName": "ZebedeeQux99",
+        "essentialOnly": {
+          "observedHosts": [
+            "rollandpick.com"
+          ],
+          "observedCookies": [],
+          "canaryObservedInRequests": false
+        },
+        "acceptAll": {
+          "observedHosts": [
+            "region1.google-analytics.com",
+            "rollandpick.com",
+            "www.googletagmanager.com"
+          ],
+          "observedCookies": [
+            "_ga",
+            "_ga_5PB6MNZNHM"
+          ],
+          "gaConfig": {
+            "anonymize_ip": true
+          },
+          "splitEventPayload": "team_split({ team_count, player_count })",
+          "canaryObservedInRequests": false
+        },
+        "privacyPolicyUrl": "https://rollandpick.com/privacy/",
+        "policyLastUpdated": "2026-10-14",
+        "policyNotes": "Accurately documents opt-in GA4 and static local execution; notes some pages may display Google AdSense or similar ads, though no ads loaded on the team picker."
+      },
+      "interactionFields": {
+        "Progressive group reveal": "no",
+        "Interactive assignment process": "no",
+        "Manual post-generation editing": "no"
+      },
+      "limits": [
+        "Only the standalone Team Picker route was tested; other Roll and Pick wheel/dice/card tools were outside scope."
+      ],
+      "rank": 306
+    },
+    {
+      "id": "spinthewheel-date-random-team-generator",
+      "issue": "https://github.com/guwidoe/awesome-group-generators/issues/11",
+      "url": "https://spinthewheel.date/random-team-generator/",
+      "overallRating": 2.5,
+      "ratings": {
+        "easeOfUse": 4.2,
+        "design": 3.4,
+        "features": 1.5,
+        "outputs": 1.0,
+        "privacy": 1.7,
+        "accountFriction": 5.0,
+        "resultQuality": 2.1
+      },
+      "method": "Opened the free public page (redirecting from /random-team-generator to /random-team-generator/) in Chromium via Playwright, tested 23-into-4, Re-draw, 7-into-3, 23-into-10, 30-into-25, 5-into-10, and duplicate/blank inputs, inspected served Next.js chunks, captured full network payloads including Clarity POST bodies, and checked the privacy, randomness, and pricing pages.",
+      "groupingCases": [
+        {
+          "name": "twenty-three-into-four",
+          "peopleCount": 23,
+          "requestedTeams": 4,
+          "groups": [
+            {
+              "team": "Team 1",
+              "members": [
+                "Player03",
+                "Player13",
+                "Player22",
+                "Player17",
+                "Player21",
+                "Player02"
+              ]
+            },
+            {
+              "team": "Team 2",
+              "members": [
+                "Player11",
+                "Player01",
+                "Player10",
+                "Player20",
+                "Player07",
+                "Player14"
+              ]
+            },
+            {
+              "team": "Team 3",
+              "members": [
+                "Player05",
+                "Player19",
+                "Player09",
+                "Player04",
+                "Player06",
+                "Player16"
+              ]
+            },
+            {
+              "team": "Team 4",
+              "members": [
+                "Player08",
+                "Player15",
+                "Player12",
+                "ZebedeeQux99",
+                "Player18"
+              ]
+            }
+          ],
+          "groupSizes": [
+            6,
+            6,
+            6,
+            5
+          ],
+          "allAssignedOnce": true,
+          "redrawVerified": true
+        },
+        {
+          "name": "seven-into-three",
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli",
+            "Flo",
+            "Gia"
+          ],
+          "requestedTeams": 3,
+          "groups": [
+            {
+              "team": "Team 1",
+              "members": [
+                "Gia",
+                "Bo",
+                "Ada"
+              ]
+            },
+            {
+              "team": "Team 2",
+              "members": [
+                "Di",
+                "Cy"
+              ]
+            },
+            {
+              "team": "Team 3",
+              "members": [
+                "Flo",
+                "Eli"
+              ]
+            }
+          ],
+          "groupSizes": [
+            3,
+            2,
+            2
+          ],
+          "allAssignedOnce": true
+        },
+        {
+          "name": "twenty-three-into-ten",
+          "peopleCount": 23,
+          "requestedTeams": 10,
+          "groupSizes": [
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "allAssignedOnce": true
+        },
+        {
+          "name": "thirty-into-twenty-five-beyond-input-max",
+          "peopleCount": 30,
+          "requestedTeams": 25,
+          "inputMinAttr": "1",
+          "inputMaxAttr": "20",
+          "renderedTeamCount": 25,
+          "badge": "30 names split into 25 teams",
+          "note": "HTML number input carries max=20 for steppers, but typed values above 20 still generate the requested count."
+        },
+        {
+          "name": "five-into-ten",
+          "people": [
+            "Ada",
+            "Bo",
+            "Cy",
+            "Di",
+            "Eli"
+          ],
+          "requestedTeams": 10,
+          "renderedTeamCount": 5,
+          "groupSizes": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "note": "Omits empty teams when requested count exceeds roster length."
+        },
+        {
+          "name": "duplicates-and-blank-lines",
+          "rawInput": "Ada\n\nAda\nBo\nCy\n   ",
+          "requestedTeams": 2,
+          "groups": [
+            {
+              "team": "Team 1",
+              "members": [
+                "Bo",
+                "Ada"
+              ]
+            },
+            {
+              "team": "Team 2",
+              "members": [
+                "Cy",
+                "Ada"
+              ]
+            }
+          ],
+          "groupSizes": [
+            2,
+            2
+          ],
+          "blankLinesTrimmed": true,
+          "duplicatesPreserved": true
+        }
+      ],
+      "uiControlsObserved": {
+        "controls": [
+          "textarea#tg-names",
+          "input#tg-teams (min=1, max=20)",
+          "Generate teams",
+          "Re-draw"
+        ],
+        "editableTeamHeadings": false,
+        "groupSizeMode": false,
+        "exportControls": [],
+        "persistsRosterAcrossReload": false,
+        "unrelatedHeaderItems": [
+          "Pricing ($5/mo Plus cloud generations)",
+          "Name this wheel modal",
+          "Sign in"
+        ]
+      },
+      "randomnessInspection": {
+        "chunk": "https://spinthewheel.date/_next/static/chunks/3t-y7loxlld_s.js",
+        "algorithm": "Fisher-Yates shuffle using crypto.getRandomValues(new Uint32Array(1)) with modulo e[0] % (n + 1), dealt round-robin (t % m)."
+      },
+      "networkAndPrivacy": {
+        "canaryName": "ZebedeeQux99",
+        "canaryObservedInPlaintextRequests": false,
+        "consentBannerPresent": false,
+        "observedHosts": [
+          "cloudflareinsights.com",
+          "fonts.googleapis.com",
+          "fonts.gstatic.com",
+          "i.clarity.ms",
+          "plausible.shipsolo.io",
+          "region1.google-analytics.com",
+          "s.clarity.ms",
+          "scripts.clarity.ms",
+          "spinthewheel.date",
+          "static.cloudflareinsights.com",
+          "www.clarity.ms",
+          "www.googletagmanager.com"
+        ],
+        "observedCookiesOnLoad": [
+          "_ga",
+          "_ga_ZKYFQW6N7Y"
+        ],
+        "firstPartyEventEndpoint": "POST https://spinthewheel.date/api/_site/events",
+        "clarityMaskingObserved": "Captured Clarity POST payloads to s.clarity.ms/collect masked textarea input as bullets and rendered list-item names as block characters.",
+        "consoleErrorsObserved": [
+          "CORS blocked XMLHttpRequest to https://cloudflareinsights.com/cdn-cgi/rum"
+        ],
+        "privacyPolicyUrl": "https://spinthewheel.date/privacy/",
+        "policyLastUpdated": "2026-12-08",
+        "policyDiscrepancy": "Privacy policy states free use 'sends nothing anywhere' and lists no third-party analytics or session-replay services, whereas live loading without consent triggered GA4 (_ga cookies), Microsoft Clarity, Plausible, Cloudflare Insights, and first-party /api/_site/events."
+      },
+      "interactionFields": {
+        "Progressive group reveal": "no",
+        "Interactive assignment process": "no",
+        "Manual post-generation editing": "no"
+      },
+      "limits": [
+        "Paid Plus cloud generations ($5/month) and separate wheel tools on spinthewheel.date were outside scope; the site FAQ notes Plus adds nothing to the free team split."
+      ],
+      "rank": 426
+    }
+  ]
+}
